@@ -1,158 +1,152 @@
+<div align="center">
+
 # Cropland–grassland contrasts in SMAP soil-moisture drydowns
+
+**What can the speed at which the soil surface dries, seen from space, tell about soil structure?**
+
+[![Code: MIT](https://img.shields.io/badge/code-MIT-1f7fa8)](LICENSE)
+[![Results: CC BY 4.0](https://img.shields.io/badge/results-CC%20BY%204.0-c8601e)](results/LICENSE.txt)
+[![Python 3.12](https://img.shields.io/badge/python-3.12-55544f)](requirements.txt)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0002--8070--8126-a6ce39)](https://orcid.org/0000-0002-8070-8126)
+
+[Results](#key-results) · [Figures](docs/FIGURES.md) · [Tables](docs/TABLES.md) · [Examples](#examples) · [Reproduce](docs/REPRODUCE.md) · [Data sources](docs/DATA_SOURCES.md) · [Data dictionary](docs/DATA_DICTIONARY.md) · [Cite](#how-to-cite)
+
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/summary_dark.png">
+  <img alt="Cropland to grassland ratio of the wet-stage loss rate by tercile of vapour pressure deficit for five SMAP sources. Every source is highest in the upper tercile; the DCA product is near 1 in the lower two." src="docs/img/summary_light.png">
+</picture>
 
 Code and author-generated results for:
 
-> Rodrigues, H. Cropland–grassland contrasts in satellite soil-moisture drydowns vary with evaporative demand and crop
-> type and are not a direct measure of soil structure. Manuscript in preparation for *Geoderma*.
+> Rodrigues, H. *Cropland–grassland contrasts in satellite soil-moisture drydowns vary with evaporative demand and crop type and are not a direct measure of soil structure.* Manuscript in preparation for *Geoderma*.
 
-The repository contains **no third-party data**. Every input dataset is public and is downloaded by the scripts
-from its original provider (table below), so the full analysis can be rebuilt from scratch. The `results/` folder
-holds only quantities produced by the author: model estimates, bootstrap and permutation summaries, and the
-HYDRUS-1D simulation outputs.
+## The question in one minute
 
-## Repository layout
+Satellites see how fast the top few centimetres of soil dry after rain, and that speed is increasingly read as a sign of soil structure and health. Cultivation, however, changes two things at once: the **structure** of the surface horizon (compaction should slow drying) and the **cover** over it (bare soil dries faster). This repository measures both sides:
+
+1. **What structure alone should do.** Pedons from the Kellogg Soil Survey Laboratory and SCAN stations give a benchmark: cropland about 5% *slower*.
+2. **What SMAP sees.** 12,179 cropland and grassland cells (9 km) compared inside 187 one-degree blocks, mostly in the US Great Plains.
+3. **What could explain the difference.** Evaporative demand, crop type and season, MODIS surface temperature, and 6,600 HYDRUS-1D runs.
+
+## Key results
+
+| Wet-stage loss rate, cropland ÷ grassland | Low VPD | Middle | High VPD |
+|---|:---:|:---:|:---:|
+| SMAP baseline product (DCA) | 0.98 (0.91–1.04) | 1.00 (0.96–1.06) | **1.20 (1.08–1.28)** |
+| Single channel, H | **1.13 (1.03–1.23)** | 1.04 (0.96–1.12) | **1.20 (1.11–1.29)** |
+| Single channel, V | **1.11 (1.03–1.18)** | 1.03 (0.98–1.10) | **1.18 (1.11–1.25)** |
+| Brightness temperature, V | **1.08 (1.00–1.15)** | 1.03 (0.98–1.09) | **1.29 (1.13–1.39)** |
+| Brightness temperature, H | **1.07 (1.00–1.14)** | 1.04 (0.99–1.11) | **1.33 (1.15–1.44)** |
+| *Structural benchmark (compaction alone)* | | *0.95 (0.90–1.00)* | |
+
+95% intervals; bold: the interval excludes 1. VPD: terciles of mean annual maximum vapour pressure deficit (< 14.6, 14.6–19.6, > 19.6 hPa). Full table with LST and regions: [Table 3](docs/TABLES.md#table-3).
+
+- **The average hides a gradient.** The sample-wide DCA ratio is 1.075 (1.011–1.135), but in the lower two VPD terciles it is compatible with the structural benchmark.
+- **Crop type and season matter.** Winter grains are fastest in autumn (1.39, 1.18–1.57); summer row crops are slowest in summer (0.87, 0.79–0.97). [Table 4](docs/TABLES.md#table-4)
+- **The surface temperature agrees in sign.** After rain, cropland re-warms faster, by +0.05, +0.13 and +0.33 K d⁻¹ from low to high VPD.
+- **In HYDRUS-1D, exposure outweighs compaction** in the top 5 cm, and residue damps the exposure effect. [Table 6](docs/TABLES.md#table-6)
+
+<details>
+<summary><b>What these results do not show</b></summary>
+
+- The average is sensitive: it falls to 1.02 in cells with at least 60 wet-stage pairs and to 1.04 (0.99–1.08) outside 30–36° N, 100–104° W.
+- With rain confirmed by Daymet it is 1.04 (0.98–1.11) with at least 8 pairs per cell and 1.005 (0.95–1.06) with at least 15; both intervals include 1.
+- The sources disagree in the low-VPD tercile, and VPD, shrubland and region vary together.
+- Fallow land is slower than grassland in autumn (0.67), which does not fit a simple exposure reading.
+- Cover is inferred from crop calendars; no field records of residue or harvest were available.
+
+</details>
+
+## Selected figures
+
+| | |
+|:---:|:---:|
+| [<img src="figures/fig1_design.png" alt="Study design: map of cells, one block, one drydown">](docs/FIGURES.md#figure-1) <br> **Fig. 1** Where and how the comparison is made | [<img src="figures/fig5_demand.png" alt="Contrast by VPD tercile, LST re-warming and number of pairs">](docs/FIGURES.md#figure-5) <br> **Fig. 5** Dependence on evaporative demand |
+| [<img src="figures/fig4_crop_calendar.png" alt="Ratios by crop type and month">](docs/FIGURES.md#figure-4) <br> **Fig. 4** Crop type, season and climate | [<img src="figures/fig7_hydrus.png" alt="HYDRUS-1D water balance and scenario ratios">](docs/FIGURES.md#figure-7) <br> **Fig. 7** HYDRUS-1D: exposure against compaction |
+
+All seven figures with captions: [docs/FIGURES.md](docs/FIGURES.md).
+
+## Examples
+
+```bash
+git clone https://github.com/HugoMachadoRodrigues/smap-drydown-evaporative-demand.git
+cd smap-drydown-evaporative-demand
+pip install numpy pandas scipy matplotlib
+```
+
+**1. Read the published estimates** ([`examples/01_read_results.py`](examples/01_read_results.py))
+
+```python
+import pandas as pd
+mod = pd.read_csv("results/modification.csv")
+v = mod[mod.section == "V"].set_index("quantity")
+print(v.loc["DCA main, VPD high", ["est", "ci_lo", "ci_hi"]])   # 1.20 (1.08-1.28)
+```
+
+**2. The loss rate of one drydown** ([`examples/02_loss_rate.py`](examples/02_loss_rate.py))
+
+```python
+k = (theta_a - theta_b) / dt / ((theta_a + theta_b) / 2 - theta_w)   # per day, per unit of water above the dry floor
+```
+
+**3. The within-block estimator on synthetic cells with a known effect** ([`examples/03_within_block_estimator.py`](examples/03_within_block_estimator.py))
+
+```text
+$ python examples/03_within_block_estimator.py
+true ratio 1.080; estimated 1.069 (95% interval 1.031-1.107); 3,600 cells, 60 one-degree blocks, 15 bootstrap blocks
+```
+
+**4. Redraw Figs. 2–7 from the published results** (a few minutes, no downloads; needs `pip install -r requirements.txt`)
+
+```bash
+cp results/* data/processed/
+python analysis/43_figures_revision.py
+```
+
+## How it works
+
+```mermaid
+flowchart LR
+  A[SMAP 9 km<br>soil moisture] --> B[Drydowns<br>loss rate k]
+  C[CDL crop and<br>grass shares] --> D[Within-block<br>contrast]
+  B --> D
+  E[Soil, climate,<br>terrain] --> D
+  F[KSSL pedons +<br>SCAN stations] --> G[Structural<br>benchmark]
+  D --> H[Contrast against<br>benchmark]
+  G --> H
+  D --> I[VPD, region,<br>crop type, season]
+  J[MODIS LST,<br>Daymet rain] --> I
+  K[HYDRUS-1D<br>6,600 runs] --> L[Exposure vs<br>compaction]
+  I --> M[Interpretation]
+  H --> M
+  L --> M
+```
+
+Model: `ln k = b·T + covariates + 1° block effect`, with `T = f_crop − f_grass` (shares of the whole cell), so `exp(2b)` is the all-cropland ÷ all-grassland ratio. Intervals: bootstrap over 2° blocks (2,000 draws). Code: [`analysis/fe_common.py`](analysis/fe_common.py).
+
+## Repository map
 
 | Folder | Contents |
 |---|---|
-| `analysis/` | All scripts, numbered in the order in which they run. Each script's docstring states its inputs, outputs and command. |
-| `results/` | Author-generated results behind every table and figure (see the map below). |
-| `figures/` | Figures 1–7 of the manuscript (PNG and PDF). |
-| `CITATION.cff`, `.zenodo.json` | Citation and archive metadata. |
-| `data/processed/` | Empty in the repository. The scripts write their intermediate and final tables here. |
+| [`analysis/`](analysis) | Numbered scripts, one line each in [docs/SCRIPTS.md](docs/SCRIPTS.md) |
+| [`results/`](results) | Author-generated estimates and HYDRUS-1D output, described in [docs/DATA_DICTIONARY.md](docs/DATA_DICTIONARY.md) |
+| [`figures/`](figures) | Figures 1–7, PNG and PDF |
+| [`docs/`](docs) | [Figures](docs/FIGURES.md), [tables](docs/TABLES.md), [scripts](docs/SCRIPTS.md), [data sources](docs/DATA_SOURCES.md), [dictionary](docs/DATA_DICTIONARY.md), [how to reproduce](docs/REPRODUCE.md) |
+| [`examples/`](examples) | Short runnable examples |
+| [`tools/`](tools) | Rebuilds the documentation (`python tools/make_docs.py`) |
+| [`data/processed/`](data/processed) | Empty; the scripts write here |
 
-Large intermediate files (the downloaded data, SMAP cube, drydown pairs and caches) go to the folder named by the
-environment variable `GEODERMA_DATA`. It defaults to `~/Data/geoderma-smap` and needs about 20 GB.
-
-## Where each table and figure comes from
-
-| Manuscript item | Script | Result file(s) in `results/` |
-|---|---|---|
-| Sample: 12,179 cells in 187 one-degree blocks, shares as fractions of the whole cell | `44_sample_whole_cell.py` | (rebuilt by the pipeline) |
-| Structural benchmark 0.950 (0.903–1.002) and its contrast with SMAP | `46_benchmark.py` (from `14_kssl_ap_contrast.py`, `17_scan_national_anchor.py`) | `benchmark_contrast.csv`, `kssl_ap_contrast.csv`, `scan_national_anchor.csv` |
-| Table 1 (HYDRUS-1D scenarios and parameter ranges) | `36_hydrus_revision.py` (`draw()`), `31_hydrus.py` (soils, column) | — (defined in the code) |
-| Table 2 (sample-wide ratio and checks; includes the conditional-denominator sensitivity) | `34_revision_sensitivities.py`, `35_grass_subclasses.py`, `37_revision_secondary.py`, `29b_dml_average.py` | `revision_estimates.csv`, `grass_subclasses.csv`, `revision_secondary.csv`, `dml_v5.csv` |
-| Drydown-sampling characteristics (Section 4.2) | `34_revision_sensitivities.py` | `revision_levels.csv` |
-| Residual spatial correlation (Section 3.3) | `34_revision_sensitivities.py` | `revision_residual_correlation.csv` |
-| Table 3 and Section 4.4 (VPD terciles by source, region, shrubland, number of pairs, realised contrasts) | `45_modification.py` | `modification.csv` |
-| Table 4 (crop type × season) and monthly bands | `34_revision_sensitivities.py` | `revision_estimates.csv` (rows "… vs grassland only"; the reference is grassland/pasture) |
-| Table 5 (MODIS LST after rain, common sample) | `37_revision_secondary.py` (part B2) | `revision_secondary.csv` (section `lst_common`) |
-| In-situ check (SCAN; SCAN and USCRN with climate only) | `24_insitu_check.py` | `insitu_check.csv` |
-| NEON eddy-covariance and sensor pairs | `32a_neon_download.py`, `32b_neon_pairs.py` | `neon_pairs.csv` |
-| Table 6 (HYDRUS-1D post-change k, day 0–1 loss) | `36_hydrus_revision.py`, `36b_hydrus_postchange.py` | `hydrus_rev_table5.csv` (file name of an earlier table number), `hydrus_rev_fixedpairs.csv`, `hydrus_rev_summary.csv` |
-| HYDRUS-1D runs (6,600) and daily 0–5 cm θ at 06:00 | `36_hydrus_revision.py` | `hydrus_rev_runs.csv`, `hydrus_rev_contrasts.csv`, `hydrus_rev_daily_theta05.npz` |
-| Fig. 1 (study design) | `42_figures.py 1` | needs the processed cell data (rebuilt by the pipeline) |
-| Fig. 2 (sample-wide contrast, permutation, dose–response) | `43_figures_revision.py 2`; permutations from `41_figure_data.py B` | `revision_estimates.csv`, `fig_placebo_draws.csv` |
-| Fig. 3 (checks) | `43_figures_revision.py 3` | `revision_estimates.csv`, `grass_subclasses.csv`, `revision_secondary.csv` |
-| Fig. 4 (crop calendar, climate) | `43_figures_revision.py 4` | `revision_estimates.csv`, `revision_secondary.csv` |
-| Fig. 5 (evaporative demand) | `43_figures_revision.py 5` | `modification.csv`, `revision_estimates.csv`, `revision_secondary.csv` |
-| Fig. 6 (MODIS LST trajectories) | `43_figures_revision.py 6` | `fig_lst_trajectory_balanced.csv`, `revision_secondary.csv` |
-| Fig. 7 (HYDRUS-1D) | `43_figures_revision.py 7` | `hydrus_rev_runs.csv`, `hydrus_rev_contrasts.csv` |
-
-The shared estimator for all SMAP contrasts is `analysis/fe_common.py`. It regresses ln k on T = f_crop − f_grass
-with soil and climate covariates and 1° block fixed effects, and draws 2,000 bootstrap samples of 2° blocks
-(seed 20261113).
-
-### Quick check: redraw Figs. 2–7 and the HYDRUS-1D table from the published results
-
-This needs no downloads. It takes a few minutes.
-
-```bash
-pip install -r requirements.txt
-cp results/* data/processed/
-python analysis/36b_hydrus_postchange.py      # rebuilds hydrus_rev_table5.csv and hydrus_rev_fixedpairs.csv
-python analysis/43_figures_revision.py        # redraws figures/fig2_…fig7_*.png|pdf
-```
-
-## Input data: sources and how they are obtained
-
-None of these files is redistributed here. The script listed in the last column downloads each one.
-
-| Data | Provider | Obtained by |
-|---|---|---|
-| SMAP L3 enhanced 9 km soil moisture, SPL3SMP_E v006 (AM and PM; brightness temperatures and SCA retrievals for the checks) | NASA NSIDC DAAC, via Earthdata OPeNDAP | `02b_smap_opendap.py` (needs a free NASA Earthdata login in `~/.netrc`) |
-| Cropland Data Layer 2015–2021 | USDA NASS, via Microsoft Planetary Computer (`usda-cdl`) | `01_greatplains_feasibility.py`, `20_crop_types.py`, `35_grass_subclasses.py`, `24_insitu_check.py` |
-| EPA Level III ecoregions (Great Plains boundary) | US EPA | `01_greatplains_feasibility.py` |
-| MIrAD-US 2017, 250 m irrigated agriculture | USGS ScienceBase item 5db08e84e4b0b0c58b56e04f | `07b_irrigation.py` (`fetch()`) |
-| SoilGrids 2.0 sand and clay | ISRIC | `07_cell_covariates.py` |
-| PRISM 4 km annual precipitation, mean temperature, maximum VPD | PRISM Climate Group, Oregon State University | `07_cell_covariates.py` |
-| Copernicus DEM GLO-90 | ESA, via Microsoft Planetary Computer | `19b_terrain.py` |
-| Census of Agriculture 2022 (county tillage practices); TIGER/Line 2022 county boundaries | USDA NASS; US Census Bureau | `22_tillage.py` |
-| KSSL laboratory data (NCSS Lab Data Mart) | USDA NRCS Soil Data Access | `10_station_pedons.py`, `14_kssl_ap_contrast.py`, `17_scan_national_anchor.py` |
-| SCAN daily soil moisture | USDA NRCS AWDB REST API | `03_stations_download.py`, `17_scan_national_anchor.py` |
-| USCRN hourly soil moisture | NOAA NCEI | `03_stations_download.py` |
-| MODIS Aqua LST, MYD11A1 v061 | NASA LP DAAC, via Microsoft Planetary Computer | `30a_lst_extract.py` |
-| Daymet v4 daily precipitation | ORNL DAAC, via Microsoft Planetary Computer | `30c_daymet_rain.py` |
-| NEON DP4.00200.001, DP1.00094.001, DP1.00044.001, DP1.00046.001 | National Ecological Observatory Network API | `32a_neon_download.py` (an optional free NEON token raises the rate limit) |
-| HYDRUS-1D 4.08 Fortran source (Phydrus build) | github.com/phydrus/source_code (LGPL-3.0) | `00_build_hydrus.py` (downloads and compiles it with gfortran) |
-
-Please cite the data providers as listed in the manuscript's References.
-
-## Running the full pipeline
-
-The analysis used Python 3.12. The package versions are in `requirements.txt`. HYDRUS-1D also needs `gfortran`
-and `make`.
-
-```bash
-pip install -r requirements.txt
-export GEODERMA_DATA=~/Data/geoderma-smap        # or any folder with ~20 GB free
-```
-
-Run the scripts in this order from the repository root. `REGION=conus` selects the conterminous US. Without it the
-scripts use the Great Plains window that the station analyses need.
-
-1. **SMAP cells, CONUS**
-   - `REGION=conus python analysis/01_greatplains_feasibility.py`: stable cropland and grassland shares per 9 km cell (CDL).
-   - Download SMAP:
-     - `REGION=conus python analysis/02b_smap_opendap.py` (AM);
-     - `REGION=conus SMAP_PASS=PM python analysis/02b_smap_opendap.py` (PM);
-     - `REGION=conus SMAP_EXTRA=1 python analysis/02b_smap_opendap.py` (brightness temperatures and alternative retrievals).
-   - `REGION=conus python analysis/04_smap_cube.py`, then `05_drydowns.py`, `07_cell_covariates.py`, `07b_irrigation.py`, `08_matching.py --no-irrigated` and `09_loss_function.py`, all with `REGION=conus`.
-2. **Stations and the structural benchmark** (default region):
-   - `01_greatplains_feasibility.py` (Great Plains boundary)
-   - `03_stations_download.py`
-   - `06_station_drydowns.py`
-   - `10_station_pedons.py`
-   - `14_kssl_ap_contrast.py`
-   - `17_scan_national_anchor.py`
-3. **Within-block sample and cell attributes:**
-   - `19_why_faster.py` (candidate sample of 15,119 cells, with shares conditional on the classified pixels; `44` below restricts it)
-   - `19b_terrain.py`, then `19_why_faster.py` again so that the terrain covariates are included
-   - `20_crop_types.py`
-   - `21_stage_demand.py`
-   - `22_tillage.py`
-   - `25_retrieval_check.py`
-4. **LST, rain and pairs (extracted for the 15,119 candidate cells):**
-   - `30a_lst_extract.py`
-   - `30c_daymet_rain.py`
-   - `33_pairs_detail.py`
-5. **Final sample and estimates:**
-   - `44_sample_whole_cell.py` (whole-cell shares; 12,179 cells). Run it once, after steps 3 and 4.
-   - `30b_lst_analysis.py`, `34_revision_sensitivities.py`, `35_grass_subclasses.py`, `46_benchmark.py`,
-     `29b_dml_average.py`, `41_figure_data.py B`, `37_revision_secondary.py`, `45_modification.py`
-   - `run_estimates.py` runs these one at a time, skips finished steps and retries failures. Keep the working copy in a
-     local folder, not in a synchronised one.
-6. **In-situ and NEON:**
-   - `24_insitu_check.py`
-   - `32a_neon_download.py`
-   - `32b_neon_pairs.py`
-7. **HYDRUS-1D:**
-   - `00_build_hydrus.py`
-   - `36_hydrus_revision.py` (6,600 runs; several hours)
-   - `36b_hydrus_postchange.py`
-8. **Figures:**
-   - `41_figure_data.py B` (permutation draws, if not run in step 5)
-   - `42_figures.py 1`
-   - `43_figures_revision.py`
-
-Scripts 08 and 09 come from an earlier matched design that the paper does not report. They are kept because 09
-writes the per-cell loss rates (`cell_loss_function_conus.csv`) that every later step uses, and 10 reuses functions
-from them.
+**No third-party data are included.** Every input is public and downloaded by the scripts from its provider: see [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md).
 
 ## How to cite
 
-Cite the archived release (see `CITATION.cff`; the Zenodo DOI of the release will be given here) and the manuscript.
+Use GitHub's *Cite this repository* button ([`CITATION.cff`](CITATION.cff)). The Zenodo DOI of the release will be given here.
 
-## Licence
+## Licence and contact
 
-Code: MIT licence (`LICENSE`). Author-generated results in `results/` and the figures: CC BY 4.0 (`results/LICENSE.txt`). The input data
-remain under their providers' terms. They are not included here.
+Code: [MIT](LICENSE). Results and figures: [CC BY 4.0](results/LICENSE.txt). Input data remain under their providers' terms.
+Generative AI (Claude, Anthropic) assisted with writing, debugging and auditing the code and with the figures; the author is responsible for the content.
+
+Hugo Rodrigues, University of Florida, IFAS Range Cattle Research and Education Center · [ORCID](https://orcid.org/0000-0002-8070-8126) · questions: [open an issue](https://github.com/HugoMachadoRodrigues/smap-drydown-evaporative-demand/issues)

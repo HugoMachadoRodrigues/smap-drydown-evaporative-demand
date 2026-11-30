@@ -1,4 +1,4 @@
-"""Figures 2-6 of the revised manuscript (pre-submission review), from the canonical estimates only.
+"""Figures 2-7 of the manuscript (pre-submission review), from the canonical estimates only.
 
 Fig 1 is unchanged (42_figures.py fig1). Styling, colours and helpers come from 42_figures.py.
 
@@ -10,7 +10,7 @@ Fig 6  HYDRUS-1D: 0-5 cm water balance (silt loam, medians over draws) and ensem
 
 Data: revision_estimates.csv, revision_secondary.csv (37), fig_placebo_draws.csv, fig_lst_trajectory_balanced.csv,
       hydrus_rev_runs.csv, hydrus_rev_contrasts.csv.
-Run:  python analysis/43_figures_revision.py [2 3 4 5 6]
+Run:  python analysis/43_figures_revision.py [2 3 4 5 6 7]
 """
 
 from __future__ import annotations
