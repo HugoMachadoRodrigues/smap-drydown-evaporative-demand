@@ -3,6 +3,7 @@ message: "If you use this code or these results, please cite this archive."
 title: "Cropland–grassland contrasts in SMAP soil-moisture drydowns: code and results"
 type: software
 version: 1.0.0
+date-released: 2026-11-30
 authors:
   - family-names: Rodrigues
     given-names: Hugo
