@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite this archive."
+title: "Cropland–grassland contrasts in SMAP soil-moisture drydowns: code and results"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Rodrigues
+    given-names: Hugo
+    orcid: "https://orcid.org/0000-0002-8070-8126"
+    affiliation: "University of Florida, Institute of Food and Agricultural Sciences, Range Cattle Research and Education Center"
+repository-code: "https://github.com/HugoMachadoRodrigues/smap-drydown-evaporative-demand"
+license: MIT
+keywords:
+  - SMAP
+  - soil moisture
+  - drydown
+  - soil structure
+  - cultivation
+  - cropland
+  - grassland
+  - vapour pressure deficit
+  - HYDRUS-1D
+  - MODIS land surface temperature
+  - Great Plains
+  - soil evaporation

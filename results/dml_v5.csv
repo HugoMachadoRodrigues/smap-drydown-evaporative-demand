@@ -1,0 +1,6 @@
+term,est,r2_T,ci_lo,ci_hi
+A DML ATE W0 soil+climate,1.0693,0.0292,1.0250,1.1217
+A DML ATE W1 +terrain,1.0622,0.3817,1.0018,1.1163
+A DML ATE W2 +tillage,1.0722,0.4150,1.0097,1.1313
+"A DML ATE W3 +block crop mix (constant within block: absorbed by FE, uninformative)",1.0676,0.4168,1.0092,1.1260
+"A DML ATE W3c +cell crop mix (diagnostic, leaks T)",1.0631,0.5500,1.0031,1.1344

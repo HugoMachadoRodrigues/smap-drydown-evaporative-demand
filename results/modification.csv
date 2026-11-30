@@ -1,0 +1,208 @@
+section,quantity,kind,est,note,ci_lo,ci_hi,cells,fe_blocks,boot_blocks
+V,group all: cells,value,12179.00000,vpd 17.6 (8.0-31.2) hPa; shrub 0.191; pairs median 78; ppt 553; crop 0.31,,,,,
+V,group VPD low: cells,value,4060.00000,vpd 12.4 (8.0-14.6) hPa; shrub 0.093; pairs median 90; ppt 527; crop 0.41,,,,,
+V,group VPD mid: cells,value,4059.00000,vpd 16.9 (14.6-19.6) hPa; shrub 0.087; pairs median 90; ppt 567; crop 0.29,,,,,
+V,group VPD high: cells,value,4060.00000,vpd 23.7 (19.6-31.2) hPa; shrub 0.394; pairs median 48; ppt 566; crop 0.23,,,,,
+V,"group VPD high, outside box: cells",value,2539.00000,vpd 22.6 (19.6-31.2) hPa; shrub 0.258; pairs median 57; ppt 599; crop 0.27,,,,,
+V,group box: cells,value,1521.00000,vpd 25.6 (21.7-29.4) hPa; shrub 0.619; pairs median 38; ppt 512; crop 0.18,,,,,
+V,group outside box: cells,value,10658.00000,vpd 16.5 (8.0-31.2) hPa; shrub 0.130; pairs median 84; ppt 559; crop 0.33,,,,,
+V,"DCA main, all",ratio,1.07531,,1.01107,1.13529,12179.00000,187.00000,75.00000
+V,"DCA Apr-Oct rules, all",ratio,1.08362,,1.02297,1.14232,12057.00000,186.00000,74.00000
+V,"SCA-H, all",ratio,1.14390,,1.07642,1.21597,12046.00000,186.00000,74.00000
+V,"SCA-V, all",ratio,1.13239,,1.07319,1.19125,12163.00000,186.00000,74.00000
+V,"TB-V, all",ratio,1.13884,,1.06557,1.20992,11397.00000,184.00000,74.00000
+V,"TB-H, all",ratio,1.15070,,1.07326,1.22818,11567.00000,185.00000,74.00000
+V,"DCA, share at 33 km, all",ratio,1.18437,,1.02269,1.33494,12179.00000,187.00000,75.00000
+V,"dry stage, all",ratio,0.94451,,0.90144,0.99740,12179.00000,187.00000,75.00000
+V,"LST excess, all seasons, all",diff,0.18472,,0.11377,0.25523,10869.00000,185.00000,75.00000
+V,"LST excess, spring, all",diff,0.46387,,0.33495,0.57120,3662.00000,158.00000,70.00000
+V,"LST excess, summer, all",diff,0.13925,,0.06774,0.20637,10589.00000,183.00000,74.00000
+V,"LST excess, autumn, all",diff,0.16661,,0.09357,0.24402,6706.00000,174.00000,73.00000
+V,"k_wet_MAM, all",ratio,1.02933,,0.96985,1.09026,9302.00000,180.00000,74.00000
+V,"k_wet_JJA, all",ratio,1.01124,,0.95509,1.07255,9154.00000,169.00000,69.00000
+V,"k_wet_SON, all",ratio,1.06944,,1.00849,1.13633,9653.00000,185.00000,75.00000
+V,"DCA main, VPD low",ratio,0.98044,,0.91335,1.04319,4060.00000,104.00000,48.00000
+V,"DCA Apr-Oct rules, VPD low",ratio,0.98521,,0.92122,1.04698,4060.00000,104.00000,48.00000
+V,"SCA-H, VPD low",ratio,1.13433,,1.02574,1.22750,4053.00000,104.00000,48.00000
+V,"SCA-V, VPD low",ratio,1.11215,,1.03149,1.18340,4058.00000,104.00000,48.00000
+V,"TB-V, VPD low",ratio,1.08066,,1.00235,1.14745,4052.00000,104.00000,48.00000
+V,"TB-H, VPD low",ratio,1.07302,,1.00292,1.13650,4059.00000,104.00000,48.00000
+V,"DCA, share at 33 km, VPD low",ratio,0.97964,,0.83061,1.15549,4060.00000,104.00000,48.00000
+V,"dry stage, VPD low",ratio,0.96354,,0.93806,0.99793,4060.00000,104.00000,48.00000
+V,"LST excess, all seasons, VPD low",diff,0.04940,,0.00857,0.09642,3756.00000,104.00000,48.00000
+V,"LST excess, spring, VPD low",diff,0.28619,,0.09526,0.48333,847.00000,75.00000,40.00000
+V,"LST excess, summer, VPD low",diff,0.03009,,-0.04100,0.10939,3814.00000,102.00000,48.00000
+V,"LST excess, autumn, VPD low",diff,0.07657,,-0.00882,0.20397,2141.00000,87.00000,44.00000
+V,"k_wet_MAM, VPD low",ratio,0.98958,,0.90871,1.06165,3652.00000,104.00000,48.00000
+V,"k_wet_JJA, VPD low",ratio,0.95119,,0.85442,1.05403,3499.00000,92.00000,42.00000
+V,"k_wet_SON, VPD low",ratio,0.97454,,0.91297,1.04400,3688.00000,104.00000,48.00000
+V,"DCA main, VPD mid",ratio,1.00297,,0.95901,1.06041,4059.00000,102.00000,47.00000
+V,"DCA Apr-Oct rules, VPD mid",ratio,1.01532,,0.96653,1.08222,4051.00000,102.00000,47.00000
+V,"SCA-H, VPD mid",ratio,1.03724,,0.96345,1.12246,3974.00000,102.00000,47.00000
+V,"SCA-V, VPD mid",ratio,1.03391,,0.97835,1.10424,4055.00000,102.00000,47.00000
+V,"TB-V, VPD mid",ratio,1.03105,,0.97681,1.09279,4000.00000,97.00000,45.00000
+V,"TB-H, VPD mid",ratio,1.04340,,0.98874,1.11009,4012.00000,97.00000,45.00000
+V,"DCA, share at 33 km, VPD mid",ratio,1.02110,,0.91690,1.17174,4059.00000,102.00000,47.00000
+V,"dry stage, VPD mid",ratio,0.96365,,0.93227,0.99394,4059.00000,102.00000,47.00000
+V,"LST excess, all seasons, VPD mid",diff,0.13440,,0.04165,0.20629,3755.00000,96.00000,46.00000
+V,"LST excess, spring, VPD mid",diff,0.36073,,0.08349,0.60749,1122.00000,82.00000,41.00000
+V,"LST excess, summer, VPD mid",diff,0.10864,,-0.00757,0.19868,3638.00000,95.00000,45.00000
+V,"LST excess, autumn, VPD mid",diff,0.17773,,0.04796,0.33220,2684.00000,88.00000,43.00000
+V,"k_wet_MAM, VPD mid",ratio,0.97658,,0.91139,1.05150,3737.00000,98.00000,45.00000
+V,"k_wet_JJA, VPD mid",ratio,0.95794,,0.91621,1.03047,3365.00000,83.00000,38.00000
+V,"k_wet_SON, VPD mid",ratio,1.04326,,0.97294,1.13396,3577.00000,99.00000,46.00000
+V,"DCA main, VPD high",ratio,1.20453,,1.08218,1.28134,4060.00000,67.00000,30.00000
+V,"DCA Apr-Oct rules, VPD high",ratio,1.20495,,1.10232,1.26670,3946.00000,66.00000,29.00000
+V,"SCA-H, VPD high",ratio,1.19662,,1.10600,1.28680,4019.00000,66.00000,29.00000
+V,"SCA-V, VPD high",ratio,1.17929,,1.10615,1.24644,4050.00000,66.00000,29.00000
+V,"TB-V, VPD high",ratio,1.28683,,1.12607,1.39071,3345.00000,65.00000,29.00000
+V,"TB-H, VPD high",ratio,1.33088,,1.15241,1.43764,3496.00000,66.00000,29.00000
+V,"DCA, share at 33 km, VPD high",ratio,1.46635,,1.13617,1.71783,4060.00000,67.00000,30.00000
+V,"dry stage, VPD high",ratio,0.92534,,0.83065,1.03218,4060.00000,67.00000,30.00000
+V,"LST excess, all seasons, VPD high",diff,0.33041,,0.20782,0.43716,3358.00000,65.00000,29.00000
+V,"LST excess, spring, VPD high",diff,0.56594,,0.41012,0.72010,1693.00000,57.00000,25.00000
+V,"LST excess, summer, VPD high",diff,0.25063,,0.08896,0.36410,3137.00000,64.00000,28.00000
+V,"LST excess, autumn, VPD high",diff,0.24798,,0.15818,0.32941,1881.00000,63.00000,28.00000
+V,"k_wet_MAM, VPD high",ratio,1.16401,,1.03089,1.28541,1913.00000,59.00000,29.00000
+V,"k_wet_JJA, VPD high",ratio,1.11290,,1.03354,1.19652,2290.00000,57.00000,26.00000
+V,"k_wet_SON, VPD high",ratio,1.25514,,1.13249,1.35442,2388.00000,63.00000,29.00000
+V,"DCA main, VPD high, outside box",ratio,1.14387,,1.06514,1.19145,2539.00000,51.00000,25.00000
+V,"DCA Apr-Oct rules, VPD high, outside box",ratio,1.15609,,1.08267,1.19380,2480.00000,50.00000,24.00000
+V,"SCA-H, VPD high, outside box",ratio,1.11623,,1.05182,1.17918,2504.00000,50.00000,24.00000
+V,"SCA-V, VPD high, outside box",ratio,1.11549,,1.06033,1.15200,2529.00000,50.00000,24.00000
+V,"TB-V, VPD high, outside box",ratio,1.21167,,1.02199,1.35237,2147.00000,49.00000,24.00000
+V,"TB-H, VPD high, outside box",ratio,1.27427,,1.07820,1.41227,2250.00000,50.00000,24.00000
+V,"DCA, share at 33 km, VPD high, outside box",ratio,1.34850,,1.14128,1.52828,2539.00000,51.00000,25.00000
+V,"dry stage, VPD high, outside box",ratio,0.98436,,0.83963,1.12787,2539.00000,51.00000,25.00000
+V,"LST excess, all seasons, VPD high, outside box",diff,0.25981,,0.14902,0.38517,2044.00000,49.00000,24.00000
+V,"LST excess, spring, VPD high, outside box",diff,0.58423,,0.37070,0.79562,674.00000,41.00000,20.00000
+V,"LST excess, summer, VPD high, outside box",diff,0.20880,,-0.00338,0.34951,2035.00000,48.00000,23.00000
+V,"LST excess, autumn, VPD high, outside box",diff,0.19500,,0.09826,0.29613,1250.00000,47.00000,23.00000
+V,"k_wet_MAM, VPD high, outside box",ratio,1.05880,,0.94665,1.13629,1423.00000,45.00000,24.00000
+V,"k_wet_JJA, VPD high, outside box",ratio,1.08556,,1.02156,1.13982,1728.00000,42.00000,21.00000
+V,"k_wet_SON, VPD high, outside box",ratio,1.20658,,1.08225,1.31054,1709.00000,47.00000,24.00000
+R,"DCA main, box",ratio,1.24125,,1.00946,1.34930,1521.00000,16.00000,5.00000
+R,"DCA Apr-Oct rules, box",ratio,1.22059,,1.01145,1.30578,1466.00000,16.00000,5.00000
+R,"SCA-H, box",ratio,1.24807,,1.07546,1.39717,1515.00000,16.00000,5.00000
+R,"SCA-V, box",ratio,1.21653,,1.08006,1.32070,1521.00000,16.00000,5.00000
+R,"TB-V, box",ratio,1.32441,,1.16584,1.45238,1198.00000,16.00000,5.00000
+R,"TB-H, box",ratio,1.30736,,1.04919,1.44366,1246.00000,16.00000,5.00000
+R,"DCA, share at 33 km, box",ratio,1.50772,,0.87527,1.94326,1521.00000,16.00000,5.00000
+R,"dry stage, box",ratio,0.85998,,0.78637,0.99618,1521.00000,16.00000,5.00000
+R,"LST excess, all seasons, box",diff,0.40726,,0.21026,0.55333,1314.00000,16.00000,5.00000
+R,"LST excess, spring, box",diff,0.56534,,0.26377,0.71259,1019.00000,16.00000,5.00000
+R,"LST excess, summer, box",diff,0.28812,,0.01639,0.42804,1102.00000,16.00000,5.00000
+R,"LST excess, autumn, box",diff,0.35476,,0.22796,0.43482,631.00000,16.00000,5.00000
+R,"k_wet_MAM, box",ratio,1.22381,,0.98329,1.43454,490.00000,14.00000,5.00000
+R,"k_wet_JJA, box",ratio,1.16830,,0.94857,1.27644,562.00000,15.00000,5.00000
+R,"k_wet_SON, box",ratio,1.28539,,1.06110,1.51272,679.00000,16.00000,5.00000
+R,"DCA main, outside box",ratio,1.03873,,0.99133,1.08170,10658.00000,171.00000,70.00000
+R,"DCA Apr-Oct rules, outside box",ratio,1.05254,,1.00406,1.10147,10591.00000,170.00000,69.00000
+R,"SCA-H, outside box",ratio,1.11454,,1.05205,1.18128,10531.00000,170.00000,69.00000
+R,"SCA-V, outside box",ratio,1.10862,,1.05438,1.16756,10642.00000,170.00000,69.00000
+R,"TB-V, outside box",ratio,1.10012,,1.03113,1.17333,10199.00000,168.00000,69.00000
+R,"TB-H, outside box",ratio,1.10924,,1.04240,1.18362,10321.00000,169.00000,69.00000
+R,"DCA, share at 33 km, outside box",ratio,1.10395,,0.98928,1.21570,10658.00000,171.00000,70.00000
+R,"dry stage, outside box",ratio,0.97121,,0.92726,1.01902,10658.00000,171.00000,70.00000
+R,"LST excess, all seasons, outside box",diff,0.14535,,0.08544,0.20377,9555.00000,169.00000,70.00000
+R,"LST excess, spring, outside box",diff,0.42342,,0.27433,0.54176,2643.00000,142.00000,65.00000
+R,"LST excess, summer, outside box",diff,0.11404,,0.03782,0.18320,9487.00000,167.00000,69.00000
+R,"LST excess, autumn, outside box",diff,0.14943,,0.07581,0.23097,6075.00000,158.00000,68.00000
+R,"k_wet_MAM, outside box",ratio,1.00464,,0.95148,1.06150,8812.00000,166.00000,69.00000
+R,"k_wet_JJA, outside box",ratio,0.99884,,0.94424,1.05905,8592.00000,154.00000,64.00000
+R,"k_wet_SON, outside box",ratio,1.04705,,0.98408,1.11253,8974.00000,169.00000,70.00000
+R,leave-one-2-degree-block-out: minimum ratio,value,1.05714,"{'lat': 32.0, 'lon': -102.0, 'n': 387.0, 'ratio': 1.057139135145346}",,,,,
+R,leave-one-2-degree-block-out: maximum ratio,value,1.08697,,,,,,
+R,leave-one-out rank 2,value,1.06030,"{'lat': 30.0, 'lon': -102.0, 'n': 267.0, 'ratio': 1.0603046655682273}",,,,,
+R,leave-one-out rank 3,value,1.06430,"{'lat': 32.0, 'lon': -100.0, 'n': 247.0, 'ratio': 1.064301996158005}",,,,,
+R,leave-one-out rank 4,value,1.07047,"{'lat': 32.0, 'lon': -104.0, 'n': 234.0, 'ratio': 1.0704697531110157}",,,,,
+M,Spearman VPD x shrub (blocks),value,0.44932,,,,,,
+M,Spearman VPD x log pairs (blocks),value,-0.47484,,,,,,
+M,T x VPD,ratio,1.10657,,1.03864,1.15105,12179.00000,187.00000,75.00000
+M,T x shrub share of grass-type area,ratio,1.09721,,1.02548,1.13336,12179.00000,187.00000,75.00000
+M,T x log pairs,ratio,0.93818,,0.89258,0.99889,12179.00000,187.00000,75.00000
+M,T x precipitation,ratio,1.03240,,0.98869,1.08562,12179.00000,187.00000,75.00000
+M,T x sand,ratio,1.01355,,0.95503,1.05833,12179.00000,187.00000,75.00000
+M,joint [VPD + shrub share of grass-type area]: T x VPD,ratio,1.07113,,1.01939,1.11884,12179.00000,187.00000,75.00000
+M,joint [VPD + shrub share of grass-type area]: T x shrub share of grass-type area,ratio,1.05584,,0.99423,1.09467,12179.00000,187.00000,75.00000
+M,joint [VPD + log pairs]: T x VPD,ratio,1.10410,,1.03712,1.16585,12179.00000,187.00000,75.00000
+M,joint [VPD + log pairs]: T x log pairs,ratio,0.99675,,0.94391,1.06800,12179.00000,187.00000,75.00000
+M,joint [VPD + shrub share of grass-type area + log pairs]: T x VPD,ratio,1.08000,,1.02770,1.13957,12179.00000,187.00000,75.00000
+M,joint [VPD + shrub share of grass-type area + log pairs]: T x shrub share of grass-type area,ratio,1.06108,,1.00011,1.10826,12179.00000,187.00000,75.00000
+M,joint [VPD + shrub share of grass-type area + log pairs]: T x log pairs,ratio,1.01649,,0.96666,1.08641,12179.00000,187.00000,75.00000
+M,joint [VPD + shrub share of grass-type area + precipitation + sand]: T x VPD,ratio,1.06981,,1.00928,1.12658,12179.00000,187.00000,75.00000
+M,joint [VPD + shrub share of grass-type area + precipitation + sand]: T x shrub share of grass-type area,ratio,1.06644,,0.99714,1.10847,12179.00000,187.00000,75.00000
+M,joint [VPD + shrub share of grass-type area + precipitation + sand]: T x precipitation,ratio,1.02568,,0.98505,1.07125,12179.00000,187.00000,75.00000
+M,joint [VPD + shrub share of grass-type area + precipitation + sand]: T x sand,ratio,0.97695,,0.93349,1.02891,12179.00000,187.00000,75.00000
+M,"VPD high, block shrub < 0.1",ratio,1.14297,,1.06643,1.20326,946.00000,27.00000,14.00000
+M,"VPD high, block shrub >= 0.5",ratio,1.24504,,1.03804,1.33646,2022.00000,24.00000,14.00000
+M,"VPD low/mid, block shrub >= 0.5",ratio,1.02799,,0.93529,1.16283,764.00000,21.00000,13.00000
+M,"VPD low/mid, block shrub < 0.1",ratio,0.98491,,0.94293,1.04001,5781.00000,100.00000,40.00000
+N,rich (>= 15 pairs in 2015-2021 and in 2022-2026): cells,value,9960.00000,vpd 16.4; shrub 0.13; pairs median 87; in box 0.03,,,,,
+N,"DCA main, rich (>= 15 pairs in 2015-2021 and in 2022-2026)",ratio,1.01784,,0.97851,1.05899,9960.00000,183.00000,75.00000
+N,"DCA Apr-Oct rules, rich (>= 15 pairs in 2015-2021 and in 2022-2026)",ratio,1.03317,,0.98968,1.07797,9951.00000,182.00000,74.00000
+N,"SCA-H, rich (>= 15 pairs in 2015-2021 and in 2022-2026)",ratio,1.12036,,1.05619,1.18629,9886.00000,182.00000,74.00000
+N,"SCA-V, rich (>= 15 pairs in 2015-2021 and in 2022-2026)",ratio,1.11328,,1.05578,1.17387,9951.00000,182.00000,74.00000
+N,"TB-V, rich (>= 15 pairs in 2015-2021 and in 2022-2026)",ratio,1.09801,,1.03591,1.16042,9863.00000,180.00000,74.00000
+N,"TB-H, rich (>= 15 pairs in 2015-2021 and in 2022-2026)",ratio,1.09825,,1.04094,1.16093,9890.00000,180.00000,74.00000
+N,"LST excess, rich (>= 15 pairs in 2015-2021 and in 2022-2026)",diff,0.15016,,0.09136,0.21013,9273.00000,180.00000,75.00000
+N,poor: cells,value,2219.00000,vpd 23.4; shrub 0.48; pairs median 32; in box 0.54,,,,,
+N,"DCA main, poor",ratio,1.23173,,1.04674,1.30908,2219.00000,88.00000,47.00000
+N,"DCA Apr-Oct rules, poor",ratio,1.23054,,1.06637,1.28411,2106.00000,87.00000,46.00000
+N,"SCA-H, poor",ratio,1.17331,,1.03713,1.30430,2160.00000,87.00000,46.00000
+N,"SCA-V, poor",ratio,1.15153,,1.02907,1.23919,2212.00000,87.00000,46.00000
+N,"TB-V, poor",ratio,1.27276,,1.06125,1.36540,1534.00000,81.00000,44.00000
+N,"TB-H, poor",ratio,1.28459,,1.04273,1.36324,1677.00000,83.00000,45.00000
+N,"LST excess, poor",diff,0.32884,,0.11979,0.46131,1596.00000,78.00000,44.00000
+N,rich cells thinned to 15 pairs (mean of 20),value,1.01921,,0.97658,1.04012,,,
+N,rich cells thinned to 30 pairs (mean of 20),value,1.02020,,0.99762,1.03652,,,
+N,"number of pairs, crop/grass",ratio,0.91571,,0.84692,0.99721,12179.00000,187.00000,75.00000
+C,"cropland vs grassland/pasture, all",ratio,1.07161,,1.01634,1.12723,12179.00000,187.00000,75.00000
+C,"shrubland vs grassland/pasture, all",ratio,0.99021,,0.90924,1.08059,12179.00000,187.00000,75.00000
+C,"cropland vs shrubland, all",ratio,1.08221,,0.97153,1.17389,12179.00000,187.00000,75.00000
+C,"cropland vs grassland/pasture, VPD high",ratio,1.21509,,1.10911,1.29463,4060.00000,67.00000,30.00000
+C,"shrubland vs grassland/pasture, VPD high",ratio,1.02499,,0.94556,1.10525,4060.00000,67.00000,30.00000
+C,"cropland vs shrubland, VPD high",ratio,1.18546,,1.03844,1.27647,4060.00000,67.00000,30.00000
+C,"cropland vs grassland/pasture, outside box",ratio,1.05294,,1.00212,1.10275,10658.00000,171.00000,70.00000
+C,"shrubland vs grassland/pasture, outside box",ratio,1.06066,,0.98224,1.12774,10658.00000,171.00000,70.00000
+C,"cropland vs shrubland, outside box",ratio,0.99272,,0.92932,1.06007,10658.00000,171.00000,70.00000
+C,"cropland vs grassland/pasture, VPD high, outside box",ratio,1.16757,,1.06892,1.23867,2539.00000,51.00000,25.00000
+C,"shrubland vs grassland/pasture, VPD high, outside box",ratio,1.08542,,0.98662,1.15915,2539.00000,51.00000,25.00000
+C,"cropland vs shrubland, VPD high, outside box",ratio,1.07569,,1.00443,1.12670,2539.00000,51.00000,25.00000
+C,"winter vs grassland/pasture, k_wet_all, outside box",ratio,1.23761,,1.10232,1.36542,10658.00000,171.00000,70.00000
+C,"summer vs grassland/pasture, k_wet_all, outside box",ratio,1.00444,,0.92888,1.09781,10658.00000,171.00000,70.00000
+C,"spring vs grassland/pasture, k_wet_all, outside box",ratio,1.08274,,0.92400,1.22487,10658.00000,171.00000,70.00000
+C,"fallow vs grassland/pasture, k_wet_all, outside box",ratio,0.88167,,0.75420,1.03789,10658.00000,171.00000,70.00000
+C,"alfalfa vs grassland/pasture, k_wet_all, outside box",ratio,0.57529,,0.41663,0.83924,10658.00000,171.00000,70.00000
+C,"winter vs grassland/pasture, k_wet_MAM, outside box",ratio,1.06260,,0.92961,1.20869,8812.00000,166.00000,69.00000
+C,"summer vs grassland/pasture, k_wet_MAM, outside box",ratio,1.04635,,0.96326,1.15357,8812.00000,166.00000,69.00000
+C,"spring vs grassland/pasture, k_wet_MAM, outside box",ratio,1.05278,,0.87903,1.23726,8812.00000,166.00000,69.00000
+C,"fallow vs grassland/pasture, k_wet_MAM, outside box",ratio,0.87671,,0.71285,1.11241,8812.00000,166.00000,69.00000
+C,"alfalfa vs grassland/pasture, k_wet_MAM, outside box",ratio,0.54400,,0.37478,0.82016,8812.00000,166.00000,69.00000
+C,"winter vs grassland/pasture, k_wet_JJA, outside box",ratio,1.12146,,0.97159,1.29134,8592.00000,154.00000,64.00000
+C,"summer vs grassland/pasture, k_wet_JJA, outside box",ratio,0.85029,,0.76366,0.95719,8592.00000,154.00000,64.00000
+C,"spring vs grassland/pasture, k_wet_JJA, outside box",ratio,1.16038,,1.02196,1.26209,8592.00000,154.00000,64.00000
+C,"fallow vs grassland/pasture, k_wet_JJA, outside box",ratio,1.10837,,0.85431,1.48632,8592.00000,154.00000,64.00000
+C,"alfalfa vs grassland/pasture, k_wet_JJA, outside box",ratio,0.62783,,0.47320,0.95167,8592.00000,154.00000,64.00000
+C,"winter vs grassland/pasture, k_wet_SON, outside box",ratio,1.45048,,1.23672,1.63034,8974.00000,169.00000,70.00000
+C,"summer vs grassland/pasture, k_wet_SON, outside box",ratio,0.99825,,0.90995,1.09586,8974.00000,169.00000,70.00000
+C,"spring vs grassland/pasture, k_wet_SON, outside box",ratio,1.05902,,0.92830,1.23909,8974.00000,169.00000,70.00000
+C,"fallow vs grassland/pasture, k_wet_SON, outside box",ratio,0.66115,,0.55975,0.83518,8974.00000,169.00000,70.00000
+C,"alfalfa vs grassland/pasture, k_wet_SON, outside box",ratio,0.57588,,0.41991,0.79945,8974.00000,169.00000,70.00000
+S,"within-block SD of T, 9 km",value,0.38948,,,,,,
+S,"median within-block range of T, 9 km",value,1.44332,,,,,,
+S,"contrast per within-block SD x 2, 9 km",ratio,1.02868,,1.00430,1.05066,12179.00000,187.00000,75.00000
+S,"contrast per median within-block IQR (0.43), 9 km",ratio,1.01581,,1.00238,1.02779,12179.00000,187.00000,75.00000
+S,"within-block SD of T, 33 km",value,0.22761,,,,,,
+S,"median within-block range of T, 33 km",value,0.70557,,,,,,
+S,"contrast per within-block SD x 2, 33 km",ratio,1.03927,,1.00512,1.06796,12179.00000,187.00000,75.00000
+S,"contrast per median within-block IQR (0.25), 33 km",ratio,1.02143,,1.00282,1.03687,12179.00000,187.00000,75.00000
+S,"within-block SD of T, 40 km",value,0.20604,,,,,,
+S,"median within-block range of T, 40 km",value,0.63640,,,,,,
+S,"contrast per within-block SD x 2, 40 km",ratio,1.03960,,1.00483,1.06835,12179.00000,187.00000,75.00000
+S,"contrast per median within-block IQR (0.24), 40 km",ratio,1.02288,,1.00281,1.03925,12179.00000,187.00000,75.00000
+B,"SMAP / benchmark, all",ratio,1.13182,"z 3.11, p 0.0019",1.04677,1.22378,12179.00000,,
+B,"SMAP / benchmark, VPD low",ratio,1.03196,"z 0.73, p 0.4658",0.94830,1.12300,4060.00000,,
+B,"SMAP / benchmark, VPD mid",ratio,1.05568,"z 1.48, p 0.1380",0.98273,1.13404,4059.00000,,
+B,"SMAP / benchmark, VPD high",ratio,1.26783,"z 4.76, p 0.0000",1.14989,1.39787,4060.00000,,
+B,"SMAP / benchmark, outside box",ratio,1.09332,"z 2.55, p 0.0107",1.02095,1.17082,10658.00000,,

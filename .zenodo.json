@@ -1,0 +1,92 @@
+{
+  "title": "Cropland–grassland contrasts in SMAP soil-moisture drydowns: code and results",
+  "upload_type": "software",
+  "description": "<p>Analysis code and author-generated results for the manuscript <em>Cropland–grassland contrasts in satellite soil-moisture drydowns vary with evaporative demand and crop type and are not a direct measure of soil structure</em> (H. Rodrigues, in preparation).</p><p>The study compares the wet-stage loss rate of soil moisture between cropland and grassland cells (12,179 cells of the 9 km SMAP enhanced product, 187 one-degree blocks, mostly in the US Great Plains) with a structural benchmark from Kellogg Soil Survey Laboratory pedons and SCAN stations, and tests how the contrast changes with vapour pressure deficit, region, shrubland, crop type and season, retrieval, brightness temperature and MODIS land surface temperature. HYDRUS-1D scenarios separate soil exposure from compaction.</p><p><strong>Contents.</strong> <code>analysis/</code>: numbered Python scripts that download the public inputs and run the full chain. <code>results/</code>: model estimates, bootstrap and permutation summaries and 6,600 HYDRUS-1D runs. <code>figures/</code>: Figures 1–7 (PNG and PDF). No third-party data are redistributed.</p><p><strong>Reuse.</strong> Code: MIT licence. Results and figures: CC BY 4.0 (see README and results/LICENSE.txt). Input data remain under their providers' terms. The README lists the script and result file behind each table and figure.</p><p>Generative AI (Claude, Anthropic) assisted with writing, debugging and auditing the analysis code and drawing the figures; the author is responsible for the content.</p>",
+  "version": "1.0.0",
+  "language": "eng",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Rodrigues, Hugo",
+      "affiliation": "University of Florida, Institute of Food and Agricultural Sciences, Range Cattle Research and Education Center",
+      "orcid": "0000-0002-8070-8126"
+    }
+  ],
+  "keywords": [
+    "SMAP",
+    "soil moisture",
+    "drydown",
+    "soil structure",
+    "cultivation",
+    "cropland",
+    "grassland",
+    "vapour pressure deficit",
+    "HYDRUS-1D",
+    "MODIS land surface temperature",
+    "Great Plains",
+    "soil evaporation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5067/m20oxizhy3rj",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5066/p9na3eo8",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5194/soil-7-217-2021",
+      "relation": "isDerivedFrom",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5069/g9028pqb",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.3334/ornldaac/2129",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5067/modis/myd11a1.061",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48443/xymh-2v16",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48443/h349-2y77",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48443/v29j-eg88",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48443/43q7-9670",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ]
+}

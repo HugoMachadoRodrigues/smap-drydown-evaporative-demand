@@ -1,0 +1,4 @@
+The author-generated results in this folder and the figures in figures/ are licensed under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/legalcode
+
+Attribution: Hugo Rodrigues. The analysis code is under the MIT licence (LICENSE, repository root).

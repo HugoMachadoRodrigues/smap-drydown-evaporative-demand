@@ -1,0 +1,3 @@
+set,n_ap,n_a,shared,d_air,d_air_lo,d_air_hi,slope,slope_lo,slope_hi,n_stations,benchmark,bench_lo,bench_hi,p_bench_ge1,smap,log_diff,ratio,ratio_lo,ratio_hi,z,p_boot
+all pedons,1674,1541,29,-0.04654,-0.05161,-0.04155,1.10055,-0.04343,2.16770,125,0.95007,0.90332,1.00203,0.02965,1.07531,0.12383,1.13183,1.04141,1.21962,3.10054,0.00260
+pedons of SCAN stations removed,1657,1529,29,-0.04650,-0.05160,-0.04139,1.10055,-0.04438,2.18176,125,0.95011,0.90270,1.00203,0.02890,1.07531,0.12379,1.13177,1.04125,1.21908,3.10002,0.00320

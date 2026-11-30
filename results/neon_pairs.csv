@@ -1,0 +1,45 @@
+pair,season,metric,est,ci_lo,ci_hi,n_crop,n_grass
+KONA/KONZ,spring,k early (ratio),0.7724,0.4291,1.4080,20,20.0000
+KONA/KONZ,spring,k late (ratio),1.2034,0.8782,2.0649,20,23.0000
+KONA/KONZ,spring,EF01 crop - grass,0.1377,-0.0427,0.3393,13,8.0000
+KONA/KONZ,spring,EF_slope crop - grass,-0.0418,-0.0924,0.0410,9,6.0000
+KONA/KONZ,summer,k early (ratio),0.9047,0.7011,1.1766,42,38.0000
+KONA/KONZ,summer,k late (ratio),0.7658,0.5936,0.9230,41,26.0000
+KONA/KONZ,summer,EF01 crop - grass,0.0630,-0.1317,0.1549,29,19.0000
+KONA/KONZ,summer,EF_slope crop - grass,-0.0163,-0.0436,0.0283,18,10.0000
+KONA/KONZ,autumn,k early (ratio),1.0874,0.5250,2.9682,15,9.0000
+KONA/KONZ,autumn,k late (ratio),0.7120,0.4865,1.0410,16,9.0000
+KONA/KONZ,autumn,EF01 crop - grass,0.1870,0.0230,0.2688,12,8.0000
+KONA/KONZ,autumn,EF_slope crop - grass,-0.0342,-0.0647,0.0115,8,8.0000
+KONA/KONZ,all,k early (ratio),0.8898,0.7402,1.1366,77,67.0000
+KONA/KONZ,all,k late (ratio),0.8157,0.7043,1.0867,77,58.0000
+KONA/KONZ,all,EF01 crop - grass,0.0239,-0.0570,0.1403,54,35.0000
+KONA/KONZ,all,EF_slope crop - grass,-0.0294,-0.0475,0.0112,35,24.0000
+STER/CPER,spring,k early (ratio),0.7732,0.4426,0.9573,17,24.0000
+STER/CPER,spring,k late (ratio),0.4871,0.3317,0.6432,19,24.0000
+STER/CPER,spring,EF01 crop - grass,0.0807,-0.1353,0.2952,6,9.0000
+STER/CPER,spring,EF_slope crop - grass,,,,2,5.0000
+STER/CPER,summer,k early (ratio),0.6015,0.4182,0.9805,28,23.0000
+STER/CPER,summer,k late (ratio),0.3282,0.2003,0.5068,23,14.0000
+STER/CPER,summer,EF01 crop - grass,0.0021,-0.1104,0.1787,10,13.0000
+STER/CPER,summer,EF_slope crop - grass,-0.0091,-0.0378,0.0573,8,6.0000
+STER/CPER,autumn,k early (ratio),1.4027,0.9847,2.5670,7,7.0000
+STER/CPER,autumn,k late (ratio),0.4774,0.2811,0.9396,6,5.0000
+STER/CPER,autumn,EF01 crop - grass,,,,2,2.0000
+STER/CPER,autumn,EF_slope crop - grass,,,,3,2.0000
+STER/CPER,all,k early (ratio),0.7496,0.6338,1.0527,52,54.0000
+STER/CPER,all,k late (ratio),0.4226,0.3374,0.5823,48,43.0000
+STER/CPER,all,EF01 crop - grass,0.0273,-0.0685,0.1457,18,24.0000
+STER/CPER,all,EF_slope crop - grass,-0.0145,-0.0482,0.0266,13,13.0000
+KONA/KONZ matched,spring,k early (paired ratio),,,,4,
+KONA/KONZ matched,spring,dEF01 (paired crop - grass),,,,4,
+KONA/KONZ matched,spring,dEF_slope (paired crop - grass),,,,2,
+KONA/KONZ matched,summer,k early (paired ratio),0.9358,0.6313,1.6321,12,
+KONA/KONZ matched,summer,dEF01 (paired crop - grass),-0.0430,-0.2742,0.0727,8,
+KONA/KONZ matched,summer,dEF_slope (paired crop - grass),,,,4,
+KONA/KONZ matched,autumn,k early (paired ratio),,,,3,
+KONA/KONZ matched,autumn,dEF01 (paired crop - grass),,,,3,
+KONA/KONZ matched,autumn,dEF_slope (paired crop - grass),,,,3,
+KONA/KONZ matched,all,k early (paired ratio),1.1578,0.7125,1.6213,19,
+KONA/KONZ matched,all,dEF01 (paired crop - grass),0.0550,-0.0974,0.1421,15,
+KONA/KONZ matched,all,dEF_slope (paired crop - grass),-0.0193,-0.0766,0.0149,9,

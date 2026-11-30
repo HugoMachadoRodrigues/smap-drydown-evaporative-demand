@@ -1,0 +1,73 @@
+region,outcome,soil,climate_control,stat,value,lo,hi,n
+CONUS,k_wet_all,air,none,Spearman,0.3785,0.1990,0.5295,126
+CONUS,k_wet_all,air,ppt+vpdmax+tmean,partial Spearman,0.3344,0.1527,0.4976,126
+CONUS,k_wet_all,ap,none,Spearman,-0.2286,-0.3899,-0.0765,148
+CONUS,k_wet_all,ap,ppt+vpdmax+tmean,partial Spearman,-0.1713,-0.3314,-0.0098,148
+CONUS,k_wet_all,sand,none,Spearman,0.4959,0.3567,0.6184,147
+CONUS,k_wet_all,sand,ppt+vpdmax+tmean,partial Spearman,0.4634,0.3299,0.5964,147
+CONUS,k_wet_all,oc,none,Spearman,-0.2132,-0.3867,-0.0509,146
+CONUS,k_wet_all,oc,ppt+vpdmax+tmean,partial Spearman,-0.0935,-0.2743,0.0900,146
+CONUS,k_wet_all,air,ppt+vpdmax+tmean,slope ln k per unit air,1.6790,0.5239,3.0684,126
+CONUS,k_wet_all,air,ppt+vpdmax+tmean,expected crop/grass ratio (air -0.046),0.9257,0.8684,0.9762,126
+CONUS,k_wet_all,air,ppt+vpdmax+tmean+sand+clay,slope ln k per unit air,1.1006,-0.0663,2.1581,125
+CONUS,k_wet_all,air,ppt+vpdmax+tmean+sand+clay,expected crop/grass ratio (air -0.046),0.9506,0.9055,1.0031,125
+CONUS,k_dry_all,air,none,Spearman,0.2442,0.0595,0.4163,126
+CONUS,k_dry_all,air,ppt+vpdmax+tmean,partial Spearman,0.2610,0.0990,0.4235,126
+CONUS,k_dry_all,ap,none,Spearman,-0.2607,-0.4160,-0.0995,148
+CONUS,k_dry_all,ap,ppt+vpdmax+tmean,partial Spearman,-0.2635,-0.4085,-0.1122,148
+CONUS,k_dry_all,sand,none,Spearman,0.4611,0.3136,0.5928,147
+CONUS,k_dry_all,sand,ppt+vpdmax+tmean,partial Spearman,0.4941,0.3659,0.6161,147
+CONUS,k_dry_all,oc,none,Spearman,-0.2443,-0.4120,-0.0883,146
+CONUS,k_dry_all,oc,ppt+vpdmax+tmean,partial Spearman,-0.2350,-0.4012,-0.0403,146
+CONUS,k_dry_all,air,ppt+vpdmax+tmean,slope ln k per unit air,0.8071,0.1160,1.8203,126
+CONUS,k_dry_all,air,ppt+vpdmax+tmean,expected crop/grass ratio (air -0.046),0.9636,0.9197,0.9947,126
+CONUS,k_dry_all,air,ppt+vpdmax+tmean+sand+clay,slope ln k per unit air,-0.0307,-0.9676,0.9022,125
+CONUS,k_dry_all,air,ppt+vpdmax+tmean+sand+clay,expected crop/grass ratio (air -0.046),1.0014,0.9593,1.0455,125
+Great Plains,k_wet_all,air,none,Spearman,0.4345,0.0269,0.7242,29
+Great Plains,k_wet_all,air,ppt+vpdmax+tmean,partial Spearman,0.2380,-0.1595,0.6866,29
+Great Plains,k_wet_all,ap,none,Spearman,-0.1193,-0.4591,0.2098,35
+Great Plains,k_wet_all,ap,ppt+vpdmax+tmean,partial Spearman,0.0997,-0.2745,0.4187,35
+Great Plains,k_wet_all,sand,none,Spearman,0.3896,0.0363,0.6709,35
+Great Plains,k_wet_all,sand,ppt+vpdmax+tmean,partial Spearman,0.1718,-0.1813,0.5304,35
+Great Plains,k_wet_all,oc,none,Spearman,-0.3320,-0.6411,0.0439,35
+Great Plains,k_wet_all,oc,ppt+vpdmax+tmean,partial Spearman,-0.1028,-0.3946,0.1982,35
+Great Plains,k_wet_all,air,ppt+vpdmax+tmean,slope ln k per unit air,0.9345,-1.1077,3.0140,29
+Great Plains,k_wet_all,air,ppt+vpdmax+tmean,expected crop/grass ratio (air -0.046),0.9579,0.8705,1.0523,29
+Great Plains,k_wet_all,air,ppt+vpdmax+tmean+sand+clay,slope ln k per unit air,0.7461,-1.6439,3.4945,29
+Great Plains,k_wet_all,air,ppt+vpdmax+tmean+sand+clay,expected crop/grass ratio (air -0.046),0.9663,0.8515,1.0786,29
+Great Plains,k_dry_all,air,none,Spearman,0.4225,0.0610,0.7101,29
+Great Plains,k_dry_all,air,ppt+vpdmax+tmean,partial Spearman,0.3186,-0.0715,0.6378,29
+Great Plains,k_dry_all,ap,none,Spearman,-0.3237,-0.5972,0.0231,35
+Great Plains,k_dry_all,ap,ppt+vpdmax+tmean,partial Spearman,-0.1520,-0.4435,0.1610,35
+Great Plains,k_dry_all,sand,none,Spearman,0.3501,0.0116,0.6313,35
+Great Plains,k_dry_all,sand,ppt+vpdmax+tmean,partial Spearman,0.3331,0.0233,0.5936,35
+Great Plains,k_dry_all,oc,none,Spearman,-0.0840,-0.4567,0.2646,35
+Great Plains,k_dry_all,oc,ppt+vpdmax+tmean,partial Spearman,-0.2099,-0.5333,0.1807,35
+Great Plains,k_dry_all,air,ppt+vpdmax+tmean,slope ln k per unit air,1.7908,0.1312,3.5793,29
+Great Plains,k_dry_all,air,ppt+vpdmax+tmean,expected crop/grass ratio (air -0.046),0.9209,0.8482,0.9940,29
+Great Plains,k_dry_all,air,ppt+vpdmax+tmean+sand+clay,slope ln k per unit air,1.2621,-0.8471,3.4810,29
+Great Plains,k_dry_all,air,ppt+vpdmax+tmean+sand+clay,expected crop/grass ratio (air -0.046),0.9436,0.8520,1.0397,29
+outside Great Plains,k_wet_all,air,none,Spearman,0.3608,0.1809,0.5219,97
+outside Great Plains,k_wet_all,air,ppt+vpdmax+tmean,partial Spearman,0.3441,0.1413,0.5139,97
+outside Great Plains,k_wet_all,ap,none,Spearman,-0.2508,-0.4106,-0.0676,113
+outside Great Plains,k_wet_all,ap,ppt+vpdmax+tmean,partial Spearman,-0.2202,-0.3765,-0.0447,113
+outside Great Plains,k_wet_all,sand,none,Spearman,0.5442,0.4017,0.6685,112
+outside Great Plains,k_wet_all,sand,ppt+vpdmax+tmean,partial Spearman,0.5264,0.3816,0.6516,112
+outside Great Plains,k_wet_all,oc,none,Spearman,-0.2029,-0.4030,-0.0035,111
+outside Great Plains,k_wet_all,oc,ppt+vpdmax+tmean,partial Spearman,-0.0700,-0.2804,0.1398,111
+outside Great Plains,k_wet_all,air,ppt+vpdmax+tmean,slope ln k per unit air,1.7727,0.5827,3.3333,97
+outside Great Plains,k_wet_all,air,ppt+vpdmax+tmean,expected crop/grass ratio (air -0.046),0.9217,0.8578,0.9736,97
+outside Great Plains,k_wet_all,air,ppt+vpdmax+tmean+sand+clay,slope ln k per unit air,0.8127,-0.4127,1.9272,96
+outside Great Plains,k_wet_all,air,ppt+vpdmax+tmean+sand+clay,expected crop/grass ratio (air -0.046),0.9633,0.9152,1.0192,96
+outside Great Plains,k_dry_all,air,none,Spearman,0.1910,-0.0065,0.3785,97
+outside Great Plains,k_dry_all,air,ppt+vpdmax+tmean,partial Spearman,0.2132,0.0173,0.3929,97
+outside Great Plains,k_dry_all,ap,none,Spearman,-0.2404,-0.4041,-0.0624,113
+outside Great Plains,k_dry_all,ap,ppt+vpdmax+tmean,partial Spearman,-0.2671,-0.4263,-0.0831,113
+outside Great Plains,k_dry_all,sand,none,Spearman,0.4749,0.2963,0.6191,112
+outside Great Plains,k_dry_all,sand,ppt+vpdmax+tmean,partial Spearman,0.4902,0.3190,0.6275,112
+outside Great Plains,k_dry_all,oc,none,Spearman,-0.2735,-0.4418,-0.0797,111
+outside Great Plains,k_dry_all,oc,ppt+vpdmax+tmean,partial Spearman,-0.2225,-0.4239,-0.0165,111
+outside Great Plains,k_dry_all,air,ppt+vpdmax+tmean,slope ln k per unit air,0.6955,-0.1041,1.7467,97
+outside Great Plains,k_dry_all,air,ppt+vpdmax+tmean,expected crop/grass ratio (air -0.046),0.9685,0.9228,1.0048,97
+outside Great Plains,k_dry_all,air,ppt+vpdmax+tmean+sand+clay,slope ln k per unit air,-0.3780,-1.4095,0.7155,96
+outside Great Plains,k_dry_all,air,ppt+vpdmax+tmean+sand+clay,expected crop/grass ratio (air -0.046),1.0175,0.9676,1.0670,96
