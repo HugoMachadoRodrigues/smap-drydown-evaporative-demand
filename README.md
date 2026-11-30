@@ -107,22 +107,10 @@ python analysis/43_figures_revision.py
 
 ## How it works
 
-```mermaid
-flowchart LR
-  A[SMAP 9 km<br>soil moisture] --> B[Drydowns<br>loss rate k]
-  C[CDL crop and<br>grass shares] --> D[Within-block<br>contrast]
-  B --> D
-  E[Soil, climate,<br>terrain] --> D
-  F[KSSL pedons +<br>SCAN stations] --> G[Structural<br>benchmark]
-  D --> H[Contrast against<br>benchmark]
-  G --> H
-  D --> I[VPD, region,<br>crop type, season]
-  J[MODIS LST,<br>Daymet rain] --> I
-  K[HYDRUS-1D<br>6,600 runs] --> L[Exposure vs<br>compaction]
-  I --> M[Interpretation]
-  H --> M
-  L --> M
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/workflow_dark.png">
+  <img alt="Workflow: SMAP, land cover, soil and climate, pedons and stations, LST and HYDRUS-1D feed the drydowns, the within-block contrast, the structural benchmark and the scenarios, which give the dependence on demand, the comparison with the benchmark and the physical plausibility." src="docs/img/workflow_light.png">
+</picture>
 
 Model: `ln k = b·T + covariates + 1° block effect`, with `T = f_crop − f_grass` (shares of the whole cell), so `exp(2b)` is the all-cropland ÷ all-grassland ratio. Intervals: bootstrap over 2° blocks (2,000 draws). Code: [`analysis/fe_common.py`](analysis/fe_common.py).
 
