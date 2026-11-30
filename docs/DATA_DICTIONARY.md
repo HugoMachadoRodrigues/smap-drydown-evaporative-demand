@@ -10,6 +10,7 @@
 | `grass_subclasses.csv` | Cropland, hay and shrubland against grassland/pasture alone | `quantity`, `ratio` | Table 2; Fig. 3 |
 | `revision_secondary.csv` | Retrievals, analysis variants, VPD and temperature terciles (`est` is a ratio) and LST contrasts (`est` is a difference, K or K d⁻¹); see `scale` | `section`, `quantity`, `scale`, `est` | Tables 2, 5; Figs. 3–6 |
 | `modification.csv` | Where the contrast comes from: `V` VPD terciles, `R` region, `M` interactions, `N` number of pairs, `C` comparator and crop types, `S` realised contrasts, `B` against the benchmark. `kind`: `ratio`, `diff` or `value` | `section`, `quantity`, `kind`, `est`, `note` | Table 3; Fig. 5 |
+| `block_summary.csv` | Means per 1° block: cells, maximum VPD (hPa), stable cropland and grassland shares, shrubland share | `lat0`, `lon0` (south-west corner), `cells`, `vpdmax` | README map |
 | `benchmark_contrast.csv` | Structural benchmark: pedon contrast `d_air` (m³ m⁻³), station `slope`, `benchmark` with `bench_lo`–`bench_hi`, and SMAP against it (`ratio`, `z`, `p_boot`) | one row per pedon set | Fig. 2 |
 | `kssl_ap_contrast.csv` | Ap minus A contrasts of air-filled porosity, bulk density and organic carbon in KSSL pedons | `variable`, `method`, `ap_minus_a` | benchmark |
 | `scan_national_anchor.csv` | Station correlations and slopes of the loss rate on soil properties | `region`, `soil`, `climate_control`, `stat`, `value` | benchmark |

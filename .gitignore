@@ -6,3 +6,5 @@ __pycache__/
 .netrc
 .neon_token
 *.env
+figures/*
+!figures/.gitkeep

@@ -1,5 +1,5 @@
-"""Rebuild docs/TABLES.md (Tables 2-5 from results/*.csv; Tables 1 and 6 from tools/table1.md and table6.md), docs/SCRIPTS.md
-(from the docstrings) and docs/FIGURES.md (from tools/captions.md). Run from the repository root: python tools/make_docs.py
+"""Rebuild docs/TABLES.md (Tables 2-5 from results/*.csv; Tables 1 and 6 from tools/table1.md and table6.md), and docs/SCRIPTS.md
+(from the docstrings). Run from the repository root: python tools/make_docs.py
 """
 import ast
 import re
@@ -68,7 +68,7 @@ for k in range(1, 7):
 
 GROUPS = [("SMAP cells and drydowns", ["region", "01", "02b", "04", "05", "07", "07b", "08", "09"]), ("Pedons, stations and benchmark", ["03", "06", "10", "14", "17", "46"]),
           ("Sample, cell attributes and pairs", ["19", "19b", "20", "21", "22", "25", "33", "44"]), ("Rain and land surface temperature", ["30a", "30b", "30c"]),
-          ("Estimates", ["fe", "29", "29b", "34", "35", "37", "45", "run"]), ("In-situ and NEON", ["24", "32a", "32b"]), ("HYDRUS-1D", ["00", "31", "36", "36b"]), ("Figures", ["41", "42", "43"])]
+          ("Estimates", ["fe", "29", "29b", "34", "35", "37", "45", "47", "run"]), ("In-situ and NEON", ["24", "32a", "32b"]), ("HYDRUS-1D", ["00", "31", "36", "36b"]), ("Figures", ["41", "42", "43"])]
 doc = {}
 for f in sorted((ROOT / "analysis").glob("*.py")):
     d = (ast.get_docstring(ast.parse(f.read_text())) or "").split("\n\n")[0]
@@ -84,13 +84,4 @@ for title, keys in GROUPS:
 assert used == set(doc), set(doc) - used
 (DOC / "SCRIPTS.md").write_text("\n".join(out))
 
-cap = (ROOT / "tools" / "captions.md").read_text()
-caps = {int(m.group(1)): " ".join(b.split()) for b in cap.split("\n---\n") if (m := re.search(r"\*\*Fig\. (\d)\.\*\*", b))}
-NAME = {1: "fig1_design", 2: "fig2_main_result", 3: "fig3_checks", 4: "fig4_crop_calendar", 5: "fig5_demand", 6: "fig6_thermal", 7: "fig7_hydrus"}
-SCR = {1: "42_figures.py"} | {k: "43_figures_revision.py" for k in range(2, 8)}
-out = ["# Figures", "", "The seven figures of the manuscript. Vector versions (PDF) are in [`figures/`](../figures). Section numbers refer to the manuscript.", ""]
-for k in range(1, 8):
-    out += [f"## Figure {k}", "", f"![Figure {k}](../figures/{NAME[k]}.png)", "", caps[k], "",
-            f"[PDF](../figures/{NAME[k]}.pdf) · script [`{SCR[k]}`](../analysis/{SCR[k]}) (`python analysis/{SCR[k]} {k}`)", ""]
-(DOC / "FIGURES.md").write_text("\n".join(out))
-print("written docs/TABLES.md, SCRIPTS.md, FIGURES.md")
+print("written docs/TABLES.md, SCRIPTS.md")

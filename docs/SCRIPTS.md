@@ -59,6 +59,7 @@ One line per script, from its docstring; open the file for inputs, outputs and t
 | [`35_grass_subclasses.py`](../analysis/35_grass_subclasses.py) | Grassland comparator by CDL class (pre-submission revision). |
 | [`37_revision_secondary.py`](../analysis/37_revision_secondary.py) | Secondary checks re-estimated with the canonical estimator of fe_common (pre-submission revision, step 4). |
 | [`45_modification.py`](../analysis/45_modification.py) | Where the wet-stage contrast comes from (evaporative demand, region, shrubland, number of pairs) and whether the other retrievals, the brightness temperatures and MODIS LST show the same pattern. |
+| [`47_block_summary.py`](../analysis/47_block_summary.py) | Means per 1 degree block of the sample: cells, maximum VPD, stable cropland and grassland shares, shrubland share. |
 | [`run_estimates.py`](../analysis/run_estimates.py) | Resumable, low-priority runner: one step at a time, retries, a local log per attempt, and a check of each step's output file. Re-running skips finished steps. Work in a local folder, never in a synced one. Run: python analysis/run_estimates.py [--list] [step ...] (naming steps redoes them) |
 
 ## In-situ and NEON

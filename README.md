@@ -9,13 +9,13 @@
 [![Python 3.12](https://img.shields.io/badge/python-3.12-55544f)](requirements.txt)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--8070--8126-a6ce39)](https://orcid.org/0000-0002-8070-8126)
 
-[Results](#key-results) · [Figures](docs/FIGURES.md) · [Tables](docs/TABLES.md) · [Examples](#examples) · [Reproduce](docs/REPRODUCE.md) · [Data sources](docs/DATA_SOURCES.md) · [Data dictionary](docs/DATA_DICTIONARY.md) · [Cite](#how-to-cite)
+[Results](#key-results) · [Gallery](docs/FIGURES.md) · [Tables](docs/TABLES.md) · [Examples](#examples) · [Reproduce](docs/REPRODUCE.md) · [Data sources](docs/DATA_SOURCES.md) · [Data dictionary](docs/DATA_DICTIONARY.md) · [Cite](#how-to-cite)
 
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/summary_dark.png">
-  <img alt="Cropland to grassland ratio of the wet-stage loss rate by tercile of vapour pressure deficit for five SMAP sources. Every source is highest in the upper tercile; the DCA product is near 1 in the lower two." src="docs/img/summary_light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/overview_dark.png">
+  <img alt="Map of the 187 one-degree blocks coloured by vapour pressure deficit, and a heat table of the cropland to grassland ratio by source and VPD tercile" src="docs/img/overview_light.png">
 </picture>
 
 Code and author-generated results for:
@@ -59,14 +59,12 @@ Satellites see how fast the top few centimetres of soil dry after rain, and that
 
 </details>
 
-## Selected figures
+## Figures
 
 | | |
 |:---:|:---:|
-| [<img src="figures/fig1_design.png" alt="Study design: map of cells, one block, one drydown">](docs/FIGURES.md#figure-1) <br> **Fig. 1** Where and how the comparison is made | [<img src="figures/fig5_demand.png" alt="Contrast by VPD tercile, LST re-warming and number of pairs">](docs/FIGURES.md#figure-5) <br> **Fig. 5** Dependence on evaporative demand |
-| [<img src="figures/fig4_crop_calendar.png" alt="Ratios by crop type and month">](docs/FIGURES.md#figure-4) <br> **Fig. 4** Crop type, season and climate | [<img src="figures/fig7_hydrus.png" alt="HYDRUS-1D water balance and scenario ratios">](docs/FIGURES.md#figure-7) <br> **Fig. 7** HYDRUS-1D: exposure against compaction |
-
-All seven figures with captions: [docs/FIGURES.md](docs/FIGURES.md).
+| [<picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/seasons_dark.png"><img alt="Seasonal ratios of summer row crops, winter small grains and fallow to grassland/pasture" src="docs/img/seasons_light.png"></picture>](docs/FIGURES.md)<br>Three crop types through the seasons | [<picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/average_dark.png"><img alt="Sample-wide ratio falling from 1.075 to 1.005 as the minimum number of wet-stage pairs rises" src="docs/img/average_light.png"></picture>](docs/FIGURES.md)<br>The sample-wide average and the number of observations |
+| [<picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/exposure_dark.png"><img alt="Distributions of the HYDRUS-1D ratio for six surface states" src="docs/img/exposure_light.png"></picture>](docs/FIGURES.md)<br>HYDRUS-1D: structure against exposure | **These figures belong to the repository.**<br>The figures of the article are different and are not included; scripts `42` and `43` draw them from `results/`.<br><br>[Full gallery](docs/FIGURES.md) |
 
 ## Examples
 
@@ -98,7 +96,7 @@ $ python examples/03_within_block_estimator.py
 true ratio 1.080; estimated 1.069 (95% interval 1.031-1.107); 3,600 cells, 60 one-degree blocks, 15 bootstrap blocks
 ```
 
-**4. Redraw Figs. 2–7 from the published results** (a few minutes, no downloads; needs `pip install -r requirements.txt`)
+**4. Redraw the figures of the article (Figs. 2–7) from the published results** (a few minutes, no downloads; needs `pip install -r requirements.txt`)
 
 ```bash
 cp results/* data/processed/
@@ -120,8 +118,8 @@ Model: `ln k = b·T + covariates + 1° block effect`, with `T = f_crop − f_gra
 |---|---|
 | [`analysis/`](analysis) | Numbered scripts, one line each in [docs/SCRIPTS.md](docs/SCRIPTS.md) |
 | [`results/`](results) | Author-generated estimates and HYDRUS-1D output, described in [docs/DATA_DICTIONARY.md](docs/DATA_DICTIONARY.md) |
-| [`figures/`](figures) | Figures 1–7, PNG and PDF |
-| [`docs/`](docs) | [Figures](docs/FIGURES.md), [tables](docs/TABLES.md), [scripts](docs/SCRIPTS.md), [data sources](docs/DATA_SOURCES.md), [dictionary](docs/DATA_DICTIONARY.md), [how to reproduce](docs/REPRODUCE.md) |
+| [`figures/`](figures) | Empty; scripts `42` and `43` write the figures of the article here |
+| [`docs/`](docs) | [Gallery](docs/FIGURES.md), [tables](docs/TABLES.md), [scripts](docs/SCRIPTS.md), [data sources](docs/DATA_SOURCES.md), [dictionary](docs/DATA_DICTIONARY.md), [how to reproduce](docs/REPRODUCE.md) |
 | [`examples/`](examples) | Short runnable examples |
 | [`tools/`](tools) | Rebuilds the documentation (`python tools/make_docs.py`) |
 | [`data/processed/`](data/processed) | Empty; the scripts write here |
