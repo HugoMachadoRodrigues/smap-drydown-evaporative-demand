@@ -155,7 +155,7 @@ def main() -> None:
         rho = pd.Series(np.log(ee[y])).rank().corr(pd.Series(ee.ring_crop - ee.ring_grass).rank())
         recs.append({"outcome": y, "controls": "spearman ring_crop-ring_grass", "n_crop": len(ee), "ratio": rho})
     res = pd.DataFrame(recs)
-    res.to_csv(PROC / "insitu_check.csv", index=False, float_format="%.4f")
+    res.to_csv(PROC / "insitu_check.csv", index=False, float_format="%.6f")
     print(res.round(3).to_string(index=False))
 
 

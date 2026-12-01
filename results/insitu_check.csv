@@ -1,13 +1,13 @@
 outcome,controls,n_crop,n_grass,ratio,ci_lo,ci_hi
-k5_wet,-,54,98.0000,0.8336,0.7187,0.9765
-k5_wet,ppt+vpdmax+tmean,54,98.0000,0.8856,0.7691,1.0154
-k5_wet,ppt+vpdmax+tmean+sand+clay,48,79.0000,0.9872,0.8405,1.1632
-k5_early,-,54,98.0000,0.8797,0.7760,0.9980
-k5_early,ppt+vpdmax+tmean,54,98.0000,0.9487,0.8400,1.0659
-k5_early,ppt+vpdmax+tmean+sand+clay,48,79.0000,1.0446,0.9191,1.1883
-k5_late,-,54,98.0000,0.8422,0.7193,0.9959
-k5_late,ppt+vpdmax+tmean,54,98.0000,0.8917,0.7708,1.0196
-k5_late,ppt+vpdmax+tmean+sand+clay,48,79.0000,0.9980,0.8541,1.1666
+k5_wet,-,54,98.000000,0.833637,0.718705,0.976548
+k5_wet,ppt+vpdmax+tmean,54,98.000000,0.885609,0.769090,1.015442
+k5_wet,ppt+vpdmax+tmean+sand+clay,48,79.000000,0.987198,0.840473,1.163175
+k5_early,-,54,98.000000,0.879660,0.776034,0.998035
+k5_early,ppt+vpdmax+tmean,54,98.000000,0.948739,0.839977,1.065920
+k5_early,ppt+vpdmax+tmean+sand+clay,48,79.000000,1.044640,0.919106,1.188255
+k5_late,-,54,98.000000,0.842177,0.719267,0.995873
+k5_late,ppt+vpdmax+tmean,54,98.000000,0.891657,0.770763,1.019562
+k5_late,ppt+vpdmax+tmean+sand+clay,48,79.000000,0.997972,0.854055,1.166623
 k5_wet,spearman ring_crop-ring_grass,180,,-0.2362,,
 k5_early,spearman ring_crop-ring_grass,180,,-0.2359,,
 k5_late,spearman ring_crop-ring_grass,180,,-0.2320,,

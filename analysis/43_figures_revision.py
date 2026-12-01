@@ -216,7 +216,7 @@ def fig4():
     nb = fig.add_axes([0.615, 0.17, 0.17, 0.64]); nb.axis("off")
     txt = [(0.98, "Winter grains", "stubble or tilled soil after\nthe June–July harvest;\nSeptember survives the\nsimultaneous band"),
            (0.62, "Summer row crops", "slower under the closed\nJuly–August canopy\n(pointwise only)"),
-           (0.30, "Alfalfa", "rare (≤ 45% of any cell):\nratios extrapolate")]
+           (0.30, "Alfalfa", "rare (at most about\n45% of a cell):\nratios extrapolate")]
     for y_, h_, b_ in txt:
         nb.text(0.02, y_, h_, fontsize=6.4, fontweight="bold", va="top", transform=nb.transAxes)
         nb.text(0.02, y_ - 0.065, b_, fontsize=6.0, va="top", transform=nb.transAxes, linespacing=1.25)
