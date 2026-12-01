@@ -170,8 +170,8 @@ def fig3():
     a.tick_params(axis="y", length=0); a.spines["left"].set_visible(False)
     one_line(a, "x"); a.set_xlim(0.90, 1.45); a.set_ylim(y + 0.5, 0.95); grid(a, "x")
     a.set_xlabel("Wet-stage loss rate k, all-cropland / all-grassland cell (95% CI; filled: excludes 1)")
-    fig.text(0.005, 0.995, "Sample-wide contrast: point estimates are mostly above 1, but the size varies and shrinks to 1.00–1.02\n"
-             "in cells with many wet-stage pairs and in the rain-screened subsets with at least 15 pairs",
+    fig.text(0.005, 0.995, "Sample-wide contrast: point estimates are mostly above 1, but the size varies and shrinks to 1.02\n"
+             "in cells with at least 60 wet-stage pairs and to 1.005 with confirmed rain and at least 15 pairs",
              fontsize=7.2, fontweight="bold", va="top")
     save(fig, "fig3_checks")
 
@@ -215,7 +215,7 @@ def fig4():
          "simultaneous band (35 estimates) excludes 1;\ndashed: months of bare soil or stubble for that crop (Great Plains calendar)")
     nb = fig.add_axes([0.615, 0.17, 0.17, 0.64]); nb.axis("off")
     txt = [(0.98, "Winter grains", "stubble or tilled soil after\nthe June–July harvest;\nSeptember survives the\nsimultaneous band"),
-           (0.62, "Summer row crops", "slower under the closed\nJuly–August canopy\n(pointwise only)"),
+           (0.62, "Summer row crops", "slower in July, under the\nclosed canopy\n(pointwise only)"),
            (0.30, "Alfalfa", "rare (at most about\n45% of a cell):\nratios extrapolate")]
     for y_, h_, b_ in txt:
         nb.text(0.02, y_, h_, fontsize=6.4, fontweight="bold", va="top", transform=nb.transAxes)
@@ -377,12 +377,12 @@ def fig6():
     one_line(b, "x"); grid(b, "x")
     b.set_yticks([-i for i in range(len(rows))]); b.set_yticklabels([r_[2] for r_ in rows], fontsize=6.2)
     b.tick_params(axis="y", length=0); b.spines["left"].set_visible(False)
-    b.set_xscale("log"); b.set_xticks([0.6, 0.8, 1, 1.25, 1.6, 2.0, 2.5])
-    b.set_xticklabels(["0.6", "0.8", "1", "1.25", "1.6", "2", "2.5"]); b.minorticks_off()
-    b.set_xlim(0.5, 2.7); b.set_ylim(-8.6, 0.9)
+    b.set_xscale("log"); b.set_xticks([0.4, 0.6, 0.8, 1, 1.25, 1.6, 2.0, 2.5])
+    b.set_xticklabels(["0.4", "0.6", "0.8", "1", "1.25", "1.6", "2", "2.5"]); b.minorticks_off()
+    b.set_xlim(0.36, 2.7); b.set_ylim(-8.6, 0.9)
     b.set_xlabel("Post-change wet-stage k of the top 5 cm, ratio to grassland\n(boxes 25–75%, lines 5–95%, 99 draws × 3 soils)")
     b.text(0.90, 0.75, "benchmark", fontsize=5.6, color=INK2, ha="right", va="center")
-    b.text(1.10, 0.75, "SMAP, VPD\nterciles", fontsize=5.6, color=CROP, ha="center", va="center")
+    b.text(1.225, 0.75, "SMAP, VPD terciles", fontsize=5.6, color=CROP, ha="left", va="center")
     b.text(2.65, -2.0, "grass history", fontsize=5.8, color=INK2, ha="right", va="bottom")
     b.text(2.65, -2.15, "own history", fontsize=5.8, color=CROP, ha="right", va="top")
     head(fig, 0.44, 0.975, "b", "Compaction slows the top 5 cm slightly; exposure speeds it up",
