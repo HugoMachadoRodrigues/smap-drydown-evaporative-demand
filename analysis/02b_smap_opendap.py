@@ -10,7 +10,7 @@ With SMAP_EXTRA=1 the AM brightness temperatures (tb_v/h_corrected) and the SCA-
 moisture go to <dir>_extra (used by 25). With REGION=conus (region.py) the window is the conterminous US; the AM pass goes to smap_dap_conus
 and, with SMAP_PASS=PM, the PM pass to smap_dap_conus_pm.
 
-Outputs: $GEODERMA_DATA/smap_dap[_conus]/<year>/<granule>.nc4  (+ grid_index.json with the row/col window)
+Outputs: $DRYDOWN_DATA/smap_dap[_conus]/<year>/<granule>.nc4  (+ grid_index.json with the row/col window)
 Run:     python analysis/02b_smap_opendap.py   (REGION=conus for CONUS)
 """
 
@@ -30,7 +30,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).parent))
 import region  # noqa: E402
 
-DATA = Path(os.environ.get("GEODERMA_DATA", Path.home() / "Data" / "geoderma-smap"))
+DATA = Path(os.environ.get("DRYDOWN_DATA", Path.home() / "Data" / "smap-drydown"))
 PM_ONLY = region.CONUS and os.environ.get("SMAP_PASS", "").upper() == "PM"
 EXTRA = os.environ.get("SMAP_EXTRA") == "1"  # AM brightness temperatures and alternative retrievals (25)
 OUT = DATA / (region.SMAP_DIR + ("_pm" if PM_ONLY else "") + ("_extra" if EXTRA else ""))

@@ -13,7 +13,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = Path(os.environ.get("GEODERMA_DATA", Path.home() / "Data" / "geoderma-smap"))
+DATA = Path(os.environ.get("DRYDOWN_DATA", Path.home() / "Data" / "smap-drydown"))
 YEARS, NCOL = (2017, 2019, 2021), 3856
 FULL = len(YEARS) * (9008.055210146 / 240) ** 2  # valid samples of a full cell over the three years
 files = [f for y in YEARS for f in sorted((DATA / "cdl_types_conus").glob(f"{y}_*.parquet"))]

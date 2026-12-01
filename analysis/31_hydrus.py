@@ -59,7 +59,7 @@ import phydrus as ps
 
 ROOT = Path(__file__).resolve().parents[1]
 PROC = ROOT / "data" / "processed"
-DATA = Path(os.environ.get("GEODERMA_DATA", Path.home() / "Data" / "geoderma-smap"))
+DATA = Path(os.environ.get("DRYDOWN_DATA", Path.home() / "Data" / "smap-drydown"))
 EXE = str(DATA / "hydrus_src" / "source_code-main" / "hydrus")
 RUNS = DATA / "hydrus_runs"
 SOILS = {  # theta_r, theta_s, alpha (1/cm), n, Ks (cm/d), l   Carsel & Parrish (1988)

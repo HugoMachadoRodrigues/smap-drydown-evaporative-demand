@@ -35,7 +35,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parents[1]
 PROC = ROOT / "data" / "processed"
-DATA = Path(os.environ.get("GEODERMA_DATA", Path.home() / "Data" / "geoderma-smap")) / "census"
+DATA = Path(os.environ.get("DRYDOWN_DATA", Path.home() / "Data" / "smap-drydown")) / "census"
 BASE = ("https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/"
         "Volume_1,_Chapter_2_County_Level/{name}/{ab}v1.txt")
 COUNTIES = "https://www2.census.gov/geo/tiger/GENZ2022/shp/cb_2022_us_county_500k.zip"

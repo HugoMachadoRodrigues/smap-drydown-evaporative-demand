@@ -13,7 +13,7 @@ An optional (free) NEON API token raises the rate limit; it is read from $NEON_A
 and is never printed or written anywhere. Without it the public API is used at the anonymous rate limit.
 Only the needed series are kept (parquet per site/product/month); the downloaded HDF5 files are deleted.
 
-Outputs: $GEODERMA_DATA/neon/{site}/{product}_{YYYY-MM}.parquet
+Outputs: $DRYDOWN_DATA/neon/{site}/{product}_{YYYY-MM}.parquet
 Run:     python analysis/32a_neon_download.py
 """
 
@@ -28,7 +28,7 @@ import numpy as np
 import pandas as pd
 import requests
 
-DATA = Path(os.environ.get("GEODERMA_DATA", Path.home() / "Data" / "geoderma-smap"))
+DATA = Path(os.environ.get("DRYDOWN_DATA", Path.home() / "Data" / "smap-drydown"))
 OUT = DATA / "neon"
 API = "https://data.neonscience.org/api/v0"
 SITES = ["KONA", "KONZ", "STER", "CPER"]

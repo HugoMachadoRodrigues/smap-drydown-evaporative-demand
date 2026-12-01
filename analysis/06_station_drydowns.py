@@ -6,7 +6,7 @@ SCAN (AWDB daily): SMS at 2 in (5 cm), % vol / 100, kept when STO at 2 in is >= 
 Values outside 0.01-0.60 m3/m3 are dropped. Each station is placed in its EASE-Grid 2.0 9 km cell,
 so its drydowns can be compared with those of the SMAP cell around it.
 
-Outputs: $GEODERMA_DATA/station_drydowns.parquet; data/processed/station_drydown_summary.csv
+Outputs: $DRYDOWN_DATA/station_drydowns.parquet; data/processed/station_drydown_summary.csv
 Run:     python analysis/06_station_drydowns.py
 """
 
@@ -23,7 +23,7 @@ from pyproj import Transformer
 
 ROOT = Path(__file__).resolve().parents[1]
 PROC = ROOT / "data" / "processed"
-DATA = Path(os.environ.get("GEODERMA_DATA", Path.home() / "Data" / "geoderma-smap"))
+DATA = Path(os.environ.get("DRYDOWN_DATA", Path.home() / "Data" / "smap-drydown"))
 spec = importlib.util.spec_from_file_location("dd", Path(__file__).with_name("05_drydowns.py"))
 dd = importlib.util.module_from_spec(spec); spec.loader.exec_module(dd)
 

@@ -7,7 +7,7 @@ Kept: AM (06:00 descending) soil moisture, the baseline retrieval, with
 and the AM vegetation opacity (tau) and vegetation water content of the same retrievals, used
 later as vegetation controls. The PM pass is stacked the same way for checks.
 
-Outputs: $GEODERMA_DATA/smap_cube.npz  (dates; sm_am, sm_pm, vod_am, vwc_am as float16, NaN where
+Outputs: $DRYDOWN_DATA/smap_cube.npz  (dates; sm_am, sm_pm, vod_am, vwc_am as float16, NaN where
          rejected; row/col offsets of the EASE-Grid 2.0 9 km window)
 Run:     python analysis/04_smap_cube.py
 """
@@ -27,7 +27,7 @@ _sys.path.insert(0, str(Path(__file__).parent))
 import region  # noqa: E402
 RS = region.SFX
 
-DATA = Path(os.environ.get("GEODERMA_DATA", Path.home() / "Data" / "geoderma-smap"))
+DATA = Path(os.environ.get("DRYDOWN_DATA", Path.home() / "Data" / "smap-drydown"))
 SRC = DATA / region.SMAP_DIR
 
 

@@ -1,7 +1,7 @@
 """Irrigated fraction of every SMAP 9 km cell, from USGS MIrAD-US 2017 (250 m, 1 = irrigated).
 
 Source: Shrestha et al. (2021), MIrAD-US version 4, ScienceBase 5db08e84e4b0b0c58b56e04f,
-file mirad250m_17v4.zip, downloaded from ScienceBase and unzipped to $GEODERMA_DATA/mirad/ by fetch() below
+file mirad250m_17v4.zip, downloaded from ScienceBase and unzipped to $DRYDOWN_DATA/mirad/ by fetch() below
 (https://www.sciencebase.gov/catalog/item/5db08e84e4b0b0c58b56e04f). Warped to the same 0.02 deg grid as 07
 (average of 0/1 = irrigated share) and averaged into the EASE-Grid 2.0 9 km cells.
 

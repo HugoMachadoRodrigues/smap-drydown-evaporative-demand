@@ -9,7 +9,7 @@ drop >= 4 K and the noise tolerance 2 K; for soil moisture 0.02 / 0.01 m3/m3), t
 Valid days: quality flag bit 0 clear for SCA; for TB, the DCA-valid days of the main cube (temperature and
 freeze filters of 04).
 
-Outputs: $GEODERMA_DATA/smap_extra_sample.npz, data/processed/retrieval_check.csv
+Outputs: $DRYDOWN_DATA/smap_extra_sample.npz, data/processed/retrieval_check.csv
 Run:     python analysis/25_retrieval_check.py
 """
 

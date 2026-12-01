@@ -85,6 +85,8 @@ One line per script, from its docstring; open the file for inputs, outputs and t
 | Script | What it does |
 |---|---|
 | [`41_figure_data.py`](../analysis/41_figure_data.py) | Data behind the explanatory figures (trajectories instead of single numbers). |
-| [`50_figures.py`](../analysis/50_figures.py) | Figures 1-7 of the manuscript, drawn from the canonical estimates only (no estimate is computed here, except the percentiles of the HYDRUS ensemble and the k of the example drydown in Fig. 1c). |
+| [`51_figure_data.py`](../analysis/51_figure_data.py) | Data behind Figs. 3, 4, 8, 9 and 13 of the article (descriptive summaries and influence; run after 44-47). |
+| [`52_figures.py`](../analysis/52_figures.py) | Figures of the article: 1 concept, 2 design, 3 setting, 4 benchmark, 5 average contrast, 6 checks, 7 evaporative demand, 8 composite drydowns, 9 influence and moderators, 10 crop calendar, 11 LST, 12 in-situ records, 13 HYDRUS-1D, and the graphical abstract (0). Values come from the canonical estimates and from the data of 51_figure_data.py; nothing is estimated here except the percentiles of the HYDRUS-1D ensemble and the example drydown. |
+| [`50_figures.py`](../analysis/50_figures.py) | Earlier figure set, replaced by 52_figures.py, which still uses its helpers and its panels of the study design, the average contrast, the checks and the LST. |
 | [`42_figures.py`](../analysis/42_figures.py) | Earlier figures of the manuscript, replaced by 50_figures.py, which still uses the Fig. 1 helpers of this script. |
 | [`43_figures_revision.py`](../analysis/43_figures_revision.py) | Earlier Figures 2-7 of the manuscript, from the canonical estimates only (replaced by 50_figures.py). |

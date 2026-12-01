@@ -15,7 +15,7 @@ of all valid AM retrievals (the dry floor), by linear regression of ln(theta - t
 Loss pairs: every pair of consecutive observations inside a drydown gives a mid-point soil
 moisture and a loss rate -dtheta/dt (m3 m-3 d-1), for the loss-function analysis.
 
-Outputs: $GEODERMA_DATA/drydown_events.parquet, drydown_pairs.parquet;
+Outputs: $DRYDOWN_DATA/drydown_events.parquet, drydown_pairs.parquet;
          data/processed/drydown_cells.csv (per cell: theta_w, events and median tau by season)
 Run:     python analysis/05_drydowns.py
 """
@@ -35,7 +35,7 @@ RS = region.SFX
 
 ROOT = Path(__file__).resolve().parents[1]
 PROC = ROOT / "data" / "processed"
-DATA = Path(os.environ.get("GEODERMA_DATA", Path.home() / "Data" / "geoderma-smap"))
+DATA = Path(os.environ.get("DRYDOWN_DATA", Path.home() / "Data" / "smap-drydown"))
 EASE_NCOL = 3856
 DTH_UP, NOISE, MAX_GAP, MIN_OBS, MIN_SPAN = 0.02, 0.01, 4, 4, 4
 SEASON = {12: "DJF", 1: "DJF", 2: "DJF", 3: "MAM", 4: "MAM", 5: "MAM", 6: "JJA", 7: "JJA", 8: "JJA",

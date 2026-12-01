@@ -44,7 +44,7 @@ def load(n, f):
 
 m05 = load("m05", "05_drydowns.py")
 PROC = m05.PROC
-DATA = Path(os.environ.get("GEODERMA_DATA", Path.home() / "Data" / "geoderma-smap"))
+DATA = Path(os.environ.get("DRYDOWN_DATA", Path.home() / "Data" / "smap-drydown"))
 NEON = DATA / "neon"
 SITES = {"KONA": ("crop", -6, 39.110446, -96.612935), "KONZ": ("grass", -6, 39.100774, -96.563075),
          "STER": ("crop", -7, 40.461894, -103.02929), "CPER": ("grass", -7, 40.815536, -104.745591)}

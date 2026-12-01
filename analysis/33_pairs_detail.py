@@ -7,7 +7,7 @@ local FE sample (why_faster_cells.csv), and keeps, for every consecutive pair in
     ta, tb (pair observation days), th_a, th_b (m3/m3), j (pair position in the drydown, 0 = first), month (of t0)
 Days are integer offsets from day0 (stored in the file metadata column 'day0' as an ISO date string).
 
-Output: $GEODERMA_DATA/pairs_detail_conus.parquet
+Output: $DRYDOWN_DATA/pairs_detail_conus.parquet
 Run:    python analysis/33_pairs_detail.py
 """
 

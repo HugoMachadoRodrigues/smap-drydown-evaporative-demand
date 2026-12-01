@@ -4,7 +4,7 @@
 
 **What can the speed at which the soil surface dries, seen from space, tell about soil structure?**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24721905.svg)](https://doi.org/10.5281/zenodo.24721905)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24701643.svg)](https://doi.org/10.5281/zenodo.24701643)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-1f7fa8)](LICENSE)
 [![Results: CC BY 4.0](https://img.shields.io/badge/results-CC%20BY%204.0-c8601e)](results/LICENSE.txt)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-55544f)](requirements.txt)
@@ -21,7 +21,7 @@
 
 Code and author-generated results for:
 
-> Rodrigues, H. *Cropland–grassland contrasts in satellite soil-moisture drydowns vary with evaporative demand and crop type and are not a direct measure of soil structure.* Manuscript in preparation for *Geoderma*.
+> Rodrigues, H. *Cropland–grassland contrasts in satellite soil-moisture drydowns vary with evaporative demand and crop type and are not a direct measure of soil structure.* Manuscript in preparation.
 
 ## The question in one minute
 
@@ -97,11 +97,11 @@ $ python examples/03_within_block_estimator.py
 true ratio 1.080; estimated 1.069 (95% interval 1.031-1.107); 3,600 cells, 60 one-degree blocks, 15 bootstrap blocks
 ```
 
-**4. Redraw the figures of the article (Figs. 2–7) from the published results** (a few minutes, no downloads; needs `pip install -r requirements.txt`)
+**4. Redraw the figures of the article (all but the maps of Figs. 2, 3 and 9) from the published results** (a few minutes, no downloads; needs `pip install -r requirements.txt`)
 
 ```bash
 cp results/* data/processed/
-python analysis/50_figures.py 2 3 4 5 6 7
+python analysis/52_figures.py 0 1 4 5 6 7 8 10 11 12 13
 ```
 
 ## How it works
@@ -119,7 +119,7 @@ Model: `ln k = b·T + covariates + 1° block effect`, with `T = f_crop − f_gra
 |---|---|
 | [`analysis/`](analysis) | Numbered scripts, one line each in [docs/SCRIPTS.md](docs/SCRIPTS.md) |
 | [`results/`](results) | Author-generated estimates and HYDRUS-1D output, described in [docs/DATA_DICTIONARY.md](docs/DATA_DICTIONARY.md) |
-| [`figures/`](figures) | Empty; script `50` writes the figures of the article here |
+| [`figures/`](figures) | Empty; script `52` writes the figures of the article here |
 | [`docs/`](docs) | [Gallery](docs/FIGURES.md), [tables](docs/TABLES.md), [scripts](docs/SCRIPTS.md), [data sources](docs/DATA_SOURCES.md), [dictionary](docs/DATA_DICTIONARY.md), [how to reproduce](docs/REPRODUCE.md) |
 | [`examples/`](examples) | Short runnable examples |
 | [`tools/`](tools) | Rebuilds the documentation (`python tools/make_docs.py`) |
@@ -129,7 +129,7 @@ Model: `ln k = b·T + covariates + 1° block effect`, with `T = f_crop − f_gra
 
 ## How to cite
 
-> Rodrigues, H., 2026. *Cropland–grassland contrasts in SMAP soil-moisture drydowns: code and results*, version 1.0.3 [Software]. Zenodo. https://doi.org/10.5281/zenodo.24721905
+> Rodrigues, H., 2026. *Cropland–grassland contrasts in SMAP soil-moisture drydowns: code and results*, version 1.0.4 [Software]. Zenodo. https://doi.org/10.5281/zenodo.24701643
 
 GitHub's *Cite this repository* button uses [`CITATION.cff`](CITATION.cff).
 

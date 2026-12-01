@@ -6,7 +6,7 @@ MODIS sinusoidal tile/row/col. Pixels are kept when QC_Day bits 0-1 <= 1 (LST pr
 error <= 2 K); the cell value is the mean of the valid pixels when at least 41 of the 81 are valid, else NaN.
 Source: Microsoft Planetary Computer collection modis-11A1-061 (COGs), hrefs signed at read time.
 
-Outputs: $GEODERMA_DATA/lst_aqua/{YYYY}.npz (dates, lst[days, cells] in K), cells.json
+Outputs: $DRYDOWN_DATA/lst_aqua/{YYYY}.npz (dates, lst[days, cells] in K), cells.json
 Run:     python analysis/30a_lst_extract.py
 """
 

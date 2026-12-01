@@ -32,7 +32,7 @@ RS = region.SFX
 
 spec = importlib.util.spec_from_file_location("m08", Path(__file__).with_name("08_matching.py"))
 m08 = importlib.util.module_from_spec(spec); spec.loader.exec_module(m08)
-PROC, DATA = m08.PROC, Path(os.environ.get("GEODERMA_DATA", Path.home() / "Data" / "geoderma-smap"))
+PROC, DATA = m08.PROC, Path(os.environ.get("DRYDOWN_DATA", Path.home() / "Data" / "smap-drydown"))
 SEASON = {12: "DJF", 1: "DJF", 2: "DJF", 3: "MAM", 4: "MAM", 5: "MAM", 6: "JJA", 7: "JJA", 8: "JJA",
           9: "SON", 10: "SON", 11: "SON"}
 MIN_PAIRS = 15

@@ -4,7 +4,7 @@ Source: the Phydrus-optimised HYDRUS-1D code, https://github.com/phydrus/source_
 not redistributed here. Compilation needs gfortran and make (see
 https://phydrus.readthedocs.io/en/latest/getting_started/compilation.html).
 
-Output: $GEODERMA_DATA/hydrus_src/source_code-main/hydrus (the executable that 31_hydrus.py expects)
+Output: $DRYDOWN_DATA/hydrus_src/source_code-main/hydrus (the executable that 31_hydrus.py expects)
 Run:    python analysis/00_build_hydrus.py
 """
 
@@ -19,7 +19,7 @@ from pathlib import Path
 
 import requests
 
-DATA = Path(os.environ.get("GEODERMA_DATA", Path.home() / "Data" / "geoderma-smap"))
+DATA = Path(os.environ.get("DRYDOWN_DATA", Path.home() / "Data" / "smap-drydown"))
 URL = "https://github.com/phydrus/source_code/archive/refs/heads/main.zip"
 
 

@@ -36,7 +36,7 @@ HERE = Path(__file__).parent
 ROOT = HERE.parent
 PROC = ROOT / "data" / "processed"
 FIG = ROOT / "figures"
-DATA = Path(os.environ.get("GEODERMA_DATA", Path.home() / "Data" / "geoderma-smap"))
+DATA = Path(os.environ.get("DRYDOWN_DATA", Path.home() / "Data" / "smap-drydown"))
 MM = 1 / 25.4
 
 CROP, GRASS = "#c8601e", "#1f7fa8"

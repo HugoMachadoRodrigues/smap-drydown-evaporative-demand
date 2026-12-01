@@ -1,14 +1,12 @@
-"""Figures 1-7 of the manuscript, drawn from the canonical estimates only (no estimate is computed here, except the
-percentiles of the HYDRUS ensemble and the k of the example drydown in Fig. 1c).
+"""Earlier figure set, replaced by 52_figures.py, which still uses its helpers and its panels of the study design, the
+average contrast, the checks and the LST.
 
 Print size: 180 mm wide, Arial, text 6.5-8 pt, fonts embedded (TrueType), PDF vector + PNG 600 dpi.
 Colours: cropland / faster than grassland = rust; grassland / slower = blue; maps and heat map: 'vik' (Crameri).
 Filled marker: the 95% interval excludes the reference value; open marker: it includes it.
 
-Replaces 42_figures.py and 43_figures_revision.py for the figures of the manuscript (42 still provides the cell, block
-and example-drydown helpers of Fig. 1). Figs. 2-7 need only results/ copied to data/processed/ (without the cell table of
-19 and 44, Fig. 2c omits the number of cells per bin); Fig. 1 needs the processed cell data and the downloads of 01, 22,
-30a and 30c.
+42_figures.py provides the cell, block and example-drydown helpers of the study-design figure, which needs the processed
+cell data and the downloads of 01, 22, 30a and 30c; the rest needs only results/ copied to data/processed/.
 
 Run:  python analysis/50_figures.py [1 2 3 4 5 6 7]
 """
@@ -37,7 +35,7 @@ from pyproj import Transformer
 HERE = Path(__file__).parent
 ROOT = HERE.parent
 PROC, FIG = ROOT / "data" / "processed", ROOT / "figures"
-DATA = Path(os.environ.get("GEODERMA_DATA", Path.home() / "Data" / "geoderma-smap"))
+DATA = Path(os.environ.get("DRYDOWN_DATA", Path.home() / "Data" / "smap-drydown"))
 MM = 1 / 25.4
 CROP, GRASS, GREEN = "#c8551b", "#1f6f9f", "#2f8f5b"
 INK, INK2, INK3, RULE, BAND = "#111111", "#4a4a4a", "#8c8c8c", "#e4e4e4", "#d9d9d9"
@@ -237,8 +235,8 @@ def fig1():
         sp.set_visible(True); sp.set_color(INK); sp.set_linewidth(1.2)
     r = b.loc[ev["cell"]]
     bx.add_patch(Rectangle((X0 + r.col * CS, Y0 - (r.row + 1) * CS), CS, CS, fill=False, ec="black", lw=1.8, zorder=6, clip_on=False))
-    halo(bx.annotate("cell in (c)", xy=(X0 + (r.col + 1) * CS, Y0 - (r.row + 0.5) * CS), xytext=(X0 + (r.col + 2.1) * CS, Y0 - (r.row - 1.1) * CS),
-                     fontsize=7, arrowprops=dict(arrowstyle="-", lw=0.7, color=INK), zorder=8))
+    bx.annotate("cell\nin (c)", xy=(X0 + r.col * CS, Y0 - (r.row + 0.5) * CS), xytext=(-9, 0), textcoords="offset points", fontsize=7, ha="right", va="center",
+                linespacing=1.1, arrowprops=dict(arrowstyle="-", lw=0.7, color=INK, shrinkA=1, shrinkB=0), annotation_clip=False, zorder=8)  # cell on the left edge of the block
     bx.plot([ex[0] + 0.3 * CS, ex[0] + 0.3 * CS + 2 * 9008], [ey[0] - 0.45 * CS] * 2, color=INK, lw=1.6, clip_on=False, solid_capstyle="butt")
     bx.text(ex[0] + 2.6 * CS, ey[0] - 0.45 * CS, "18 km", fontsize=6.8, va="center", ha="left")
     panel(fig, 0.612, 0.992, "b", f"One block ({la}–{la + 1}° N, {-lo - 1}–{-lo}° W; {len(b)} cells)")
@@ -307,7 +305,7 @@ def fig2():
     b.text(1.0225, top * 0.36, f"{len(pl):,} permuted\nmaps: 0 reach it", fontsize=6.8, ha="left", va="center", color=INK2, linespacing=1.25)
     assert int((np.abs(np.log(pl.ratio)) >= abs(np.log(obs))).sum()) == 0
     panel(fig, 0.690, 0.985, "b", "Permutation of $T$ within blocks")
-    c = fig.add_axes([0.750, 0.150, 0.240, 0.265]); cells = PROC / "why_faster_cells.csv"; w = pd.read_csv(cells).f_stable_crop if cells.exists() else None
+    c = fig.add_axes([0.750, 0.150, 0.240, 0.265]); cells = next((f for f in (PROC / "why_faster_cells.csv", PROC / "fig_cells_setting.csv") if f.exists()), PROC / "none"); w = pd.read_csv(cells).f_stable_crop if cells.exists() else None
     n = [] if w is None else [int(((w >= x) & (w < y)).sum()) for x, y in ((-1, .2), (.2, .4), (.4, .6), (.6, .8), (.8, 1.01))]
     ref1(c, True); rules(c, "y"); c.plot(0, 1, "s", ms=4.6, mfc="white", mec=INK2, mew=1.1, zorder=5); e = [1.0]
     for i, k in enumerate(("0.2-0.4", "0.4-0.6", "0.6-0.8", "0.8-1.0"), 1):

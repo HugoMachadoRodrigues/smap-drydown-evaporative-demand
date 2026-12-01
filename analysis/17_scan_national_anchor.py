@@ -16,7 +16,7 @@ Tests (n = stations with k_wet and measured soil):
     the same restricted to the Great Plains and outside it (does the slope transfer?)
     k_dry as a control stage
 
-Outputs: $GEODERMA_DATA/stations/scan/*.json (cache), data/processed/scan_national_anchor.csv,
+Outputs: $DRYDOWN_DATA/stations/scan/*.json (cache), data/processed/scan_national_anchor.csv,
          scan_national_stations.csv
 Run:     python analysis/17_scan_national_anchor.py
 """
@@ -47,7 +47,7 @@ m06 = load("m06", "06_station_drydowns.py")
 m10 = load("m10", "10_station_pedons.py")
 PROC, DATA = m10.PROC, m10.DATA
 AWDB = "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1"
-UA = {"User-Agent": "geoderma-cultivation-signature research script"}
+UA = {"User-Agent": "smap-drydown research script"}
 D_AIR = -0.046  # KSSL Great Plains Ap - A (14)
 rng = np.random.default_rng(20261111)
 

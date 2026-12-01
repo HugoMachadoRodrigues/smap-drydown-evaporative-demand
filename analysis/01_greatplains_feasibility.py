@@ -94,9 +94,9 @@ def tiles(gp: gpd.GeoDataFrame) -> dict[str, dict[int, str]]:
 
 
 def process_tile(key: str, hrefs: dict[int, str], geom) -> pd.DataFrame | None:
-    """Cached per tile in $GEODERMA_DATA/cdl_tiles[_conus]/, so an interrupted run resumes."""
+    """Cached per tile in $DRYDOWN_DATA/cdl_tiles[_conus]/, so an interrupted run resumes."""
     import os, time
-    cache = Path(os.environ.get("GEODERMA_DATA", Path.home() / "Data" / "geoderma-smap")) / f"cdl_tiles{region.SFX}"
+    cache = Path(os.environ.get("DRYDOWN_DATA", Path.home() / "Data" / "smap-drydown")) / f"cdl_tiles{region.SFX}"
     cache.mkdir(parents=True, exist_ok=True)
     f = cache / f"{key}.parquet"
     if f.exists():

@@ -5,7 +5,7 @@ over the 9 x 9 km footprint of each 9 km EASE2 cell (Daymet pixels within +-4 km
 x/y), Apr-Oct 2015-2020. Daymet years have 365 days (31 December dropped in leap years); dates are taken from the
 store's time coordinate.
 
-Outputs: $GEODERMA_DATA/daymet_prcp_sample.npz (dates, prcp[days, cells] mm/d)
+Outputs: $DRYDOWN_DATA/daymet_prcp_sample.npz (dates, prcp[days, cells] mm/d)
 Run:     python analysis/30c_daymet_rain.py
 """
 
@@ -25,7 +25,7 @@ from pyproj import Transformer
 
 ROOT = Path(__file__).resolve().parents[1]
 PROC = ROOT / "data" / "processed"
-DATA = Path(os.environ.get("GEODERMA_DATA", Path.home() / "Data" / "geoderma-smap"))
+DATA = Path(os.environ.get("DRYDOWN_DATA", Path.home() / "Data" / "smap-drydown"))
 YEARS = range(2015, 2021)
 HALF = 4  # pixels each side -> 9 x 9 km
 

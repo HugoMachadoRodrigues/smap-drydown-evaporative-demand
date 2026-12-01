@@ -2,7 +2,7 @@
 
 [← README](../README.md)
 
-Figures drawn for this repository from [`results/`](../results). They are different from the figures of the article, which are not included here; the script that draws those is [`50_figures.py`](../analysis/50_figures.py) (see [REPRODUCE.md](REPRODUCE.md)).
+Figures drawn for this repository from [`results/`](../results). They are different from the figures of the article, which are not included here; the script that draws those is [`52_figures.py`](../analysis/52_figures.py) (see [REPRODUCE.md](REPRODUCE.md)).
 
 Rebuild: `python examples/make_readme_figures.py` and `python examples/make_workflow_figure.py`.
 

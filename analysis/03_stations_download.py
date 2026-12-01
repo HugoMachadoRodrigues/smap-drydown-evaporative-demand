@@ -7,7 +7,7 @@ SCAN (USDA NRCS AWDB REST API, public): daily soil moisture (SMS, % vol) and soi
     code of the NRCS laboratory pedon described at the site (pedonCode), used later for the
     measured soil properties.
 
-Outputs: $GEODERMA_DATA/stations/uscrn/<file>.txt, stations/scan/<triplet>.json,
+Outputs: $DRYDOWN_DATA/stations/uscrn/<file>.txt, stations/scan/<triplet>.json,
          data/processed/stations.csv (network, id, name, lat, lon, elevation, pedonCode, years)
 Run:     python analysis/03_stations_download.py
 """
@@ -27,13 +27,13 @@ from shapely.geometry import Point
 
 ROOT = Path(__file__).resolve().parents[1]
 PROC = ROOT / "data" / "processed"
-DATA = Path(os.environ.get("GEODERMA_DATA", Path.home() / "Data" / "geoderma-smap"))
+DATA = Path(os.environ.get("DRYDOWN_DATA", Path.home() / "Data" / "smap-drydown"))
 OUT = DATA / "stations"
 YEARS = range(2015, 2027)
 USCRN = "https://www.ncei.noaa.gov/pub/data/uscrn/products"
 AWDB = "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1"
 STATES = ["MT", "ND", "SD", "WY", "NE", "CO", "KS", "OK", "TX", "NM", "MN", "IA", "MO"]
-UA = {"User-Agent": "geoderma-cultivation-signature research script"}
+UA = {"User-Agent": "smap-drydown research script"}
 
 
 def great_plains():

@@ -13,7 +13,7 @@ station slope (ln k_wet per unit air-filled porosity), here recomputed from the 
 Air-filled porosity at 1/3 bar = 1 - BD/2.65 - theta_33 (volumetric), measured clod BD and water
 retention only (the KSSL calculated column falls back on default densities).
 
-Outputs: data/processed/kssl_ap_contrast.csv, $GEODERMA_DATA/kssl_greatplains_surface.csv (cache)
+Outputs: data/processed/kssl_ap_contrast.csv, $DRYDOWN_DATA/kssl_greatplains_surface.csv (cache)
 Run:     python analysis/14_kssl_ap_contrast.py
 """
 

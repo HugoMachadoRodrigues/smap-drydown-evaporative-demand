@@ -34,7 +34,7 @@ RS = region.SFX
 
 ROOT = Path(__file__).resolve().parents[1]
 PROC = ROOT / "data" / "processed"
-DATA = Path(os.environ.get("GEODERMA_DATA", Path.home() / "Data" / "geoderma-smap"))
+DATA = Path(os.environ.get("DRYDOWN_DATA", Path.home() / "Data" / "smap-drydown"))
 EASE_RES, EASE_X0, EASE_Y0, EASE_NCOL = 9008.055210146, -17367530.44516138, 7314540.830638505, 3856
 BOX = region.BOX
 RES = 0.02
