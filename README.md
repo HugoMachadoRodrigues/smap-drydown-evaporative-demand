@@ -21,7 +21,7 @@
 
 Code and author-generated results for:
 
-> Rodrigues, H. *Cropland–grassland contrasts in satellite soil-moisture drydowns vary with evaporative demand and crop type and are not a direct measure of soil structure.* Manuscript in preparation.
+> Rodrigues, H. *Satellite-observed differences in post-rain soil drying between croplands and grasslands are largest in regions with high vapour pressure deficit.* Manuscript in preparation.
 
 ## The question in one minute
 

@@ -3,7 +3,7 @@
   A  setting of each cell: T, maximum VPD, k_wet, number of wet-stage pairs, shrubland share of the grass-type area
   B  composite drydowns: storage above the dry floor relative to its value at the wetting observation,
      w(t) = (theta - theta_w) / (theta_0 - theta_w), in drydowns that start wet (relative moisture > 0.7), March-November,
-     and last at least 6 days, so that the same drydowns contribute to every lag up to day 6. Per cell: median w at each
+     and last at least 6 days; each lag uses the drydowns with an observation on that day. Per cell: median w at each
      lag (at least 5 drydowns). Group curves: cells with T >= 0.5 or <= -0.5, mean of the 1 degree block means of the
      blocks that hold both groups; contrast: 2b of the model of fe_common on w (difference scale), all cells, by VPD
      tercile.
