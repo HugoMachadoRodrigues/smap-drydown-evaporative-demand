@@ -12,7 +12,7 @@ V,"SCA-H, all",ratio,1.14390,,1.07642,1.21597,12046.00000,186.00000,74.00000
 V,"SCA-V, all",ratio,1.13239,,1.07319,1.19125,12163.00000,186.00000,74.00000
 V,"TB-V, all",ratio,1.13884,,1.06557,1.20992,11397.00000,184.00000,74.00000
 V,"TB-H, all",ratio,1.15070,,1.07326,1.22818,11567.00000,185.00000,74.00000
-V,"DCA, share at 33 km, all",ratio,1.18437,,1.02269,1.33494,12179.00000,187.00000,75.00000
+V,"DCA, share at 33 km, all",ratio,1.18441,,1.02285,1.33458,12179.00000,187.00000,75.00000
 V,"dry stage, all",ratio,0.94451,,0.90144,0.99740,12179.00000,187.00000,75.00000
 V,"LST excess, all seasons, all",diff,0.18472,,0.11377,0.25523,10869.00000,185.00000,75.00000
 V,"LST excess, spring, all",diff,0.46387,,0.33495,0.57120,3662.00000,158.00000,70.00000
@@ -27,7 +27,7 @@ V,"SCA-H, VPD low",ratio,1.13433,,1.02574,1.22750,4053.00000,104.00000,48.00000
 V,"SCA-V, VPD low",ratio,1.11215,,1.03149,1.18340,4058.00000,104.00000,48.00000
 V,"TB-V, VPD low",ratio,1.08066,,1.00235,1.14745,4052.00000,104.00000,48.00000
 V,"TB-H, VPD low",ratio,1.07302,,1.00292,1.13650,4059.00000,104.00000,48.00000
-V,"DCA, share at 33 km, VPD low",ratio,0.97964,,0.83061,1.15549,4060.00000,104.00000,48.00000
+V,"DCA, share at 33 km, VPD low",ratio,0.97955,,0.83062,1.15488,4060.00000,104.00000,48.00000
 V,"dry stage, VPD low",ratio,0.96354,,0.93806,0.99793,4060.00000,104.00000,48.00000
 V,"LST excess, all seasons, VPD low",diff,0.04940,,0.00857,0.09642,3756.00000,104.00000,48.00000
 V,"LST excess, spring, VPD low",diff,0.28619,,0.09526,0.48333,847.00000,75.00000,40.00000
@@ -42,7 +42,7 @@ V,"SCA-H, VPD mid",ratio,1.03724,,0.96345,1.12246,3974.00000,102.00000,47.00000
 V,"SCA-V, VPD mid",ratio,1.03391,,0.97835,1.10424,4055.00000,102.00000,47.00000
 V,"TB-V, VPD mid",ratio,1.03105,,0.97681,1.09279,4000.00000,97.00000,45.00000
 V,"TB-H, VPD mid",ratio,1.04340,,0.98874,1.11009,4012.00000,97.00000,45.00000
-V,"DCA, share at 33 km, VPD mid",ratio,1.02110,,0.91690,1.17174,4059.00000,102.00000,47.00000
+V,"DCA, share at 33 km, VPD mid",ratio,1.02105,,0.91706,1.16974,4059.00000,102.00000,47.00000
 V,"dry stage, VPD mid",ratio,0.96365,,0.93227,0.99394,4059.00000,102.00000,47.00000
 V,"LST excess, all seasons, VPD mid",diff,0.13440,,0.04165,0.20629,3755.00000,96.00000,46.00000
 V,"LST excess, spring, VPD mid",diff,0.36073,,0.08349,0.60749,1122.00000,82.00000,41.00000
@@ -57,7 +57,7 @@ V,"SCA-H, VPD high",ratio,1.19662,,1.10600,1.28680,4019.00000,66.00000,29.00000
 V,"SCA-V, VPD high",ratio,1.17929,,1.10615,1.24644,4050.00000,66.00000,29.00000
 V,"TB-V, VPD high",ratio,1.28683,,1.12607,1.39071,3345.00000,65.00000,29.00000
 V,"TB-H, VPD high",ratio,1.33088,,1.15241,1.43764,3496.00000,66.00000,29.00000
-V,"DCA, share at 33 km, VPD high",ratio,1.46635,,1.13617,1.71783,4060.00000,67.00000,30.00000
+V,"DCA, share at 33 km, VPD high",ratio,1.46578,,1.13702,1.71734,4060.00000,67.00000,30.00000
 V,"dry stage, VPD high",ratio,0.92534,,0.83065,1.03218,4060.00000,67.00000,30.00000
 V,"LST excess, all seasons, VPD high",diff,0.33041,,0.20782,0.43716,3358.00000,65.00000,29.00000
 V,"LST excess, spring, VPD high",diff,0.56594,,0.41012,0.72010,1693.00000,57.00000,25.00000
@@ -72,7 +72,7 @@ V,"SCA-H, VPD high, outside box",ratio,1.11623,,1.05182,1.17918,2504.00000,50.00
 V,"SCA-V, VPD high, outside box",ratio,1.11549,,1.06033,1.15200,2529.00000,50.00000,24.00000
 V,"TB-V, VPD high, outside box",ratio,1.21167,,1.02199,1.35237,2147.00000,49.00000,24.00000
 V,"TB-H, VPD high, outside box",ratio,1.27427,,1.07820,1.41227,2250.00000,50.00000,24.00000
-V,"DCA, share at 33 km, VPD high, outside box",ratio,1.34850,,1.14128,1.52828,2539.00000,51.00000,25.00000
+V,"DCA, share at 33 km, VPD high, outside box",ratio,1.34809,,1.14234,1.53015,2539.00000,51.00000,25.00000
 V,"dry stage, VPD high, outside box",ratio,0.98436,,0.83963,1.12787,2539.00000,51.00000,25.00000
 V,"LST excess, all seasons, VPD high, outside box",diff,0.25981,,0.14902,0.38517,2044.00000,49.00000,24.00000
 V,"LST excess, spring, VPD high, outside box",diff,0.58423,,0.37070,0.79562,674.00000,41.00000,20.00000
@@ -87,7 +87,7 @@ R,"SCA-H, box",ratio,1.24807,,1.07546,1.39717,1515.00000,16.00000,5.00000
 R,"SCA-V, box",ratio,1.21653,,1.08006,1.32070,1521.00000,16.00000,5.00000
 R,"TB-V, box",ratio,1.32441,,1.16584,1.45238,1198.00000,16.00000,5.00000
 R,"TB-H, box",ratio,1.30736,,1.04919,1.44366,1246.00000,16.00000,5.00000
-R,"DCA, share at 33 km, box",ratio,1.50772,,0.87527,1.94326,1521.00000,16.00000,5.00000
+R,"DCA, share at 33 km, box",ratio,1.50732,,0.87532,1.94246,1521.00000,16.00000,5.00000
 R,"dry stage, box",ratio,0.85998,,0.78637,0.99618,1521.00000,16.00000,5.00000
 R,"LST excess, all seasons, box",diff,0.40726,,0.21026,0.55333,1314.00000,16.00000,5.00000
 R,"LST excess, spring, box",diff,0.56534,,0.26377,0.71259,1019.00000,16.00000,5.00000
@@ -102,7 +102,7 @@ R,"SCA-H, outside box",ratio,1.11454,,1.05205,1.18128,10531.00000,170.00000,69.0
 R,"SCA-V, outside box",ratio,1.10862,,1.05438,1.16756,10642.00000,170.00000,69.00000
 R,"TB-V, outside box",ratio,1.10012,,1.03113,1.17333,10199.00000,168.00000,69.00000
 R,"TB-H, outside box",ratio,1.10924,,1.04240,1.18362,10321.00000,169.00000,69.00000
-R,"DCA, share at 33 km, outside box",ratio,1.10395,,0.98928,1.21570,10658.00000,171.00000,70.00000
+R,"DCA, share at 33 km, outside box",ratio,1.10429,,0.98967,1.21630,10658.00000,171.00000,70.00000
 R,"dry stage, outside box",ratio,0.97121,,0.92726,1.01902,10658.00000,171.00000,70.00000
 R,"LST excess, all seasons, outside box",diff,0.14535,,0.08544,0.20377,9555.00000,169.00000,70.00000
 R,"LST excess, spring, outside box",diff,0.42342,,0.27433,0.54176,2643.00000,142.00000,65.00000
@@ -193,16 +193,16 @@ S,"within-block SD of T, 9 km",value,0.38948,,,,,,
 S,"median within-block range of T, 9 km",value,1.44332,,,,,,
 S,"contrast per within-block SD x 2, 9 km",ratio,1.02868,,1.00430,1.05066,12179.00000,187.00000,75.00000
 S,"contrast per median within-block IQR (0.43), 9 km",ratio,1.01581,,1.00238,1.02779,12179.00000,187.00000,75.00000
-S,"within-block SD of T, 33 km",value,0.22761,,,,,,
-S,"median within-block range of T, 33 km",value,0.70557,,,,,,
-S,"contrast per within-block SD x 2, 33 km",ratio,1.03927,,1.00512,1.06796,12179.00000,187.00000,75.00000
-S,"contrast per median within-block IQR (0.25), 33 km",ratio,1.02143,,1.00282,1.03687,12179.00000,187.00000,75.00000
-S,"within-block SD of T, 40 km",value,0.20604,,,,,,
-S,"median within-block range of T, 40 km",value,0.63640,,,,,,
-S,"contrast per within-block SD x 2, 40 km",ratio,1.03960,,1.00483,1.06835,12179.00000,187.00000,75.00000
-S,"contrast per median within-block IQR (0.24), 40 km",ratio,1.02288,,1.00281,1.03925,12179.00000,187.00000,75.00000
-B,"SMAP / benchmark, all",ratio,1.13182,"z 3.11, p 0.0019",1.04677,1.22378,12179.00000,,
-B,"SMAP / benchmark, VPD low",ratio,1.03196,"z 0.73, p 0.4658",0.94830,1.12300,4060.00000,,
-B,"SMAP / benchmark, VPD mid",ratio,1.05568,"z 1.48, p 0.1380",0.98273,1.13404,4059.00000,,
-B,"SMAP / benchmark, VPD high",ratio,1.26783,"z 4.76, p 0.0000",1.14989,1.39787,4060.00000,,
-B,"SMAP / benchmark, outside box",ratio,1.09332,"z 2.55, p 0.0107",1.02095,1.17082,10658.00000,,
+S,"within-block SD of T, 33 km",value,0.22797,,,,,,
+S,"median within-block range of T, 33 km",value,0.70606,,,,,,
+S,"contrast per within-block SD x 2, 33 km",ratio,1.03934,,1.00516,1.06801,12179.00000,187.00000,75.00000
+S,"contrast per median within-block IQR (0.25), 33 km",ratio,1.02143,,1.00284,1.03683,12179.00000,187.00000,75.00000
+S,"within-block SD of T, 40 km",value,0.20641,,,,,,
+S,"median within-block range of T, 40 km",value,0.63678,,,,,,
+S,"contrast per within-block SD x 2, 40 km",ratio,1.03970,,1.00504,1.06835,12179.00000,187.00000,75.00000
+S,"contrast per median within-block IQR (0.24), 40 km",ratio,1.02299,,1.00294,1.03935,12179.00000,187.00000,75.00000
+B,"SMAP / benchmark, all",ratio,1.13182,bootstrap p 0.00301; z 3.10,1.04181,1.21831,12179.00000,,
+B,"SMAP / benchmark, VPD low",ratio,1.03196,bootstrap p 0.51181; z 0.73,0.94371,1.11822,4060.00000,,
+B,"SMAP / benchmark, VPD mid",ratio,1.05568,bootstrap p 0.13280; z 1.48,0.98436,1.13675,4059.00000,,
+B,"SMAP / benchmark, VPD high",ratio,1.26783,bootstrap p 0.00004; z 4.76,1.12688,1.37189,4060.00000,,
+B,"SMAP / benchmark, outside box",ratio,1.09332,bootstrap p 0.01494; z 2.55,1.01695,1.16649,10658.00000,,

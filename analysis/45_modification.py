@@ -61,9 +61,7 @@ if not fd.exists():
 dca = pd.read_csv(fd, index_col=0).reindex(d.index)
 SRC = {"DCA main": y, "DCA Apr-Oct rules": ly(dca.k_wet), "SCA-H": ly(x.scah_k_wet), "SCA-V": ly(x.scav_k_wet), "TB-V": ly(x.tbv_k_wet), "TB-H": ly(x.tbh_k_wet)}
 lst = pd.read_csv(PROC / "cell_lst_conus.csv", index_col=0).reindex(d.index)
-lu = pd.read_csv(PROC / "conus_conversion_cells.csv").set_index("cell")
-grid = lu[["row", "col", "f_stable_crop", "f_stable_grass"]].join(pd.read_csv(PROC / "cell_covariates_conus.csv").set_index("cell")[["sand", "clay"]])
-S = {fw: m34.smooth(grid, ["f_stable_crop", "f_stable_grass", "sand", "clay"], fw).reindex(d.index) for fw in (33, 40)}
+S = {fw: m34.support(fw, d.index) for fw in (33, 40)}
 Ts = {fw: (S[fw].f_stable_crop - S[fw].f_stable_grass).to_numpy() for fw in S}
 D33 = d.assign(sand=S[33].sand, clay=S[33].clay)
 for g, k in G.items():
@@ -131,10 +129,10 @@ for lab, t, dd in (("9 km", T, d), ("33 km", Ts[33], D33), ("40 km", Ts[40], d.a
     rg = pd.Series(np.asarray(t)).groupby(fe.to_numpy()).agg(lambda v: v.max() - v.min()).median()
     info("S", f"within-block SD of T, {lab}", w.std()); info("S", f"median within-block range of T, {lab}", rg)
     add("S", f"contrast per within-block SD x 2, {lab}", r, scale=2 * w.std()); add("S", f"contrast per median within-block IQR ({iq:.2f}), {lab}", r, scale=iq)
-# benchmark
-bm = pd.read_csv(PROC / "benchmark_contrast.csv").iloc[0]; lb = np.log(bm.benchmark); sb = (np.log(bm.bench_hi) - np.log(bm.bench_lo)) / 3.92
-from scipy.stats import norm
+# benchmark: same procedure as the sample-wide comparison of 46 (all pairs of SMAP and benchmark draws)
+bd = np.load(PROC / "benchmark_draws.npy"); lb = np.log(pd.read_csv(PROC / "benchmark_contrast.csv").iloc[0].benchmark)
 for g in ("all", "VPD low", "VPD mid", "VPD high", "outside box"):
-    k = G[g]; r = F.estimate(d[k], y[k], [T[k]], return_draws=True); dif = 2 * r["est"][0] - lb; se = np.hypot(2 * r["draws"][:, 0].std(ddof=1), sb)
-    R.append({"section": "B", "quantity": f"SMAP / benchmark, {g}", "kind": "ratio", "est": np.exp(dif), "ci_lo": np.exp(dif - 1.96 * se), "ci_hi": np.exp(dif + 1.96 * se), "cells": int(k.sum()), "note": f"z {dif/se:.2f}, p {2*(1-norm.cdf(abs(dif/se))):.4f}"}); print(R[-1], flush=True)
+    k = G[g]; r = F.estimate(d[k], y[k], [T[k]], return_draws=True); sd_ = 2 * r["draws"][:, 0]; dif = 2 * r["est"][0] - lb
+    lo, hi, pb = F.pairwise_contrast(sd_, bd); z_ = dif / np.sqrt(sd_.var(ddof=1) + bd.var(ddof=1))
+    R.append({"section": "B", "quantity": f"SMAP / benchmark, {g}", "kind": "ratio", "est": np.exp(dif), "ci_lo": np.exp(lo), "ci_hi": np.exp(hi), "cells": int(k.sum()), "note": f"bootstrap p {pb:.5f}; z {z_:.2f}"}); print(R[-1], flush=True)
 pd.DataFrame(R).to_csv(PROC / "modification.csv", index=False, float_format="%.5f")

@@ -84,3 +84,13 @@ def ratio_row(name, r, j=0, scale=2.0, **extra):
     return {"quantity": name, "ratio": float(np.exp(scale * r["est"][j])), "ci_lo": float(np.exp(scale * r["lo"][j])),
             "ci_hi": float(np.exp(scale * r["hi"][j])), "cells": r["cells"], "fe_blocks": r["fe_blocks"],
             "boot_blocks": r["boot_blocks"], **extra}
+
+
+def pairwise_contrast(a, b):
+    """Percentile interval (2.5-97.5%) and two-sided bootstrap p of a - b from independent draws a and b, over all pairs."""
+    b = np.sort(np.asarray(b, float)); a = np.asarray(a, float)
+    ge = np.searchsorted(b, a, side="right")  # pairs with b <= a, that is a - b >= 0
+    le = b.size - np.searchsorted(b, a, side="left")  # pairs with b >= a
+    n = a.size * b.size
+    d = (a[:, None] - b[None, :: max(1, b.size // 5000)]).ravel()
+    return float(np.percentile(d, 2.5)), float(np.percentile(d, 97.5)), float(min(1.0, 2 * min(ge.sum(), le.sum()) / n))

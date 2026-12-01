@@ -64,8 +64,10 @@ scripts use the Great Plains window that the station analyses need.
    - `33_pairs_detail.py`
 5. **Final sample and estimates:**
    - `44_sample_whole_cell.py` (whole-cell shares; 12,179 cells). Run it once, after steps 3 and 4.
-   - `30b_lst_analysis.py`, `34_revision_sensitivities.py`, `35_grass_subclasses.py`, `46_benchmark.py`,
-     `29b_dml_average.py`, `41_figure_data.py B`, `37_revision_secondary.py`, `45_modification.py`
+   - `48_cdl_valid_area.py` (area with valid CDL data, for the 33–40 km kernels)
+   - `35_grass_subclasses.py`, then `34_revision_sensitivities.py` (its part F reads the table that 35 writes)
+   - `46_benchmark.py`, then `29b_dml_average.py`, `41_figure_data.py B`, `30b_lst_analysis.py`,
+     `37_revision_secondary.py`, `45_modification.py` (reads the benchmark draws of 46) and `47_block_summary.py`
    - `run_estimates.py` runs these one at a time, skips finished steps and retries failures. Keep the working copy in a
      local folder, not in a synchronised one.
 6. **In-situ and NEON:**

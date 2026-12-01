@@ -9,8 +9,10 @@ assert "CloudStorage" not in str(W), "run from a local folder, not from OneDrive
 def rows(f, n, col=None, vals=()):
     d = pd.read_csv(PROC / f); return len(d) >= n and (col is None or set(vals) <= set(d[col].astype(str)))
 STEPS = {  # name: (command, check of the output)
-    "34": (["34_revision_sensitivities.py"], lambda: rows("revision_estimates.csv", 100, "section", list("ABCDEF"))),
+    "44": (["44_sample_whole_cell.py"], lambda: rows("why_faster_cells_classified_denominator.csv", 15119) and rows("why_faster_cells.csv", 12179) and "fc_stable_crop" in pd.read_csv(PROC / "why_faster_cells.csv", nrows=1)),
+    "48": (["48_cdl_valid_area.py"], lambda: rows("cdl_valid_share.csv", 90000)),
     "35": (["35_grass_subclasses.py"], lambda: rows("grass_subclasses.csv", 6)),
+    "34": (["34_revision_sensitivities.py"], lambda: rows("revision_estimates.csv", 100, "section", list("ABCDEF"))),
     "46": (["46_benchmark.py"], lambda: rows("benchmark_contrast.csv", 2)),
     "29b": (["29b_dml_average.py"], lambda: rows("dml_v5.csv", 4)),
     "41B": (["41_figure_data.py", "B"], lambda: rows("fig_placebo_draws.csv", 1000)),
@@ -18,6 +20,7 @@ STEPS = {  # name: (command, check of the output)
     "37": (["37_revision_secondary.py", "A", "B", "B2", "D"], lambda: rows("revision_secondary.csv", 80, "section", ["retrieval", "lst", "lst_common", "variants"])),
     "37C": (["37_revision_secondary.py", "C"], lambda: rows("fig_lst_trajectory_balanced.csv", 20)),
     "45": (["45_modification.py"], lambda: rows("modification.csv", 150, "section", list("VRMNCSB"))),
+    "47": (["47_block_summary.py"], lambda: (W / "results" / "block_summary.csv").exists()),
     "36b": (["36b_hydrus_postchange.py"], lambda: rows("hydrus_rev_table5.csv", 40)),
 }
 def good(s):

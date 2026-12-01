@@ -301,19 +301,38 @@ def smooth(grid_df, cols, fwhm_km):
     return pd.DataFrame(out)
 
 
+def support(fw, index):
+    """Cropland and grassland shares and soil averaged over a Gaussian kernel (FWHM fw km), for the cells in index.
+    Cover: kernel sum of the shares of the whole cell / kernel sum of the area with valid CDL data (48), so that a cell
+    that is always in other classes counts as zero cover and a cell outside the CDL counts as missing. Soil: mean over
+    the cells with data. `present`: the cover renormalised over the cells of the table only (version 1.0.0)."""
+    lu = pd.read_csv(PROC / "conus_conversion_cells.csv").set_index("cell")
+    vs = pd.read_csv(PROC / "cdl_valid_share.csv").set_index("cell")
+    cv = pd.read_csv(PROC / "cell_covariates_conus.csv").set_index("cell")[["sand", "clay"]]
+    sh = ["f_stable_crop", "f_stable_grass"]
+    g = vs.join(lu[sh], how="left")
+    g[sh] = g[sh].fillna(0.0)
+    g = g[g.valid_share > 0].join(cv)
+    s = smooth(g, sh + ["valid_share", "sand", "clay"], fw)
+    out = pd.DataFrame({c: s[c] / s.valid_share for c in sh} | {c: s[c] for c in ("sand", "clay")})
+    old = smooth(lu[["row", "col"] + sh], sh, fw)
+    out["T_present"] = (old.f_stable_crop - old.f_stable_grass).reindex(out.index)
+    out["n_zero_cells"] = len(g.index.difference(lu.index))
+    return out.reindex(index)
+
+
 def part_e(d):
     old = pd.read_csv(PROC / "why_faster_cells_classified_denominator.csv").set_index("cell")
     for lab, e, tt in (("conditional shares, conditional 80% filter", old, old.f_stable_crop - old.f_stable_grass),
                        ("conditional shares, whole-cell sample", d, d.fc_stable_crop - d.fc_stable_grass)):
         for o, on in (("k_wet_all", "k wet"), ("k_dry_all", "k dry")):
             r = F.estimate(e, logy(e[o]), [tt.to_numpy()]); add("E", f"denominator: {lab}, {on}", r)
-    lu = pd.read_csv(PROC / "conus_conversion_cells.csv").set_index("cell")
-    cv = pd.read_csv(PROC / "cell_covariates_conus.csv").set_index("cell")[["sand", "clay"]]
-    g = lu[["row", "col", "f_stable_crop", "f_stable_grass"]].join(cv)
     y = logy(d.k_wet_all)
     for fw in (33, 40):
-        s = smooth(g, ["f_stable_crop", "f_stable_grass", "sand", "clay"], fw).reindex(d.index)
+        s = support(fw, d.index)
         Ts = (s.f_stable_crop - s.f_stable_grass).to_numpy()
+        print(f"{fw} km: {int(s.n_zero_cells.iloc[0])} zero-cover cells added; |dT| against the cells-present kernel max {np.nanmax(np.abs(Ts - s.T_present)):.4f}, mean {np.nanmean(np.abs(Ts - s.T_present)):.5f}")
+        r = F.estimate(d.assign(sand=s.sand, clay=s.clay), y, [s.T_present.to_numpy()]); add("E", f"T smoothed {fw} km, kernel renormalised over the cells of the table only", r)
         e = d.copy(); e["sand"], e["clay"] = s.sand.to_numpy(), s.clay.to_numpy()
         r = F.estimate(e, y, [Ts]); add("E", f"T smoothed, Gaussian {fw} km FWHM (soil smoothed too)", r)
         r = F.estimate(d, y, [Ts]); add("E", f"T smoothed {fw} km, cell-scale soil", r)

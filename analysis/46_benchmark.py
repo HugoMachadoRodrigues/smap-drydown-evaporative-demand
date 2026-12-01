@@ -54,11 +54,13 @@ rows = []
 for lab, xx in (("all pedons", x), ("pedons of SCAN stations removed", x[~shared])):
     a, ad = pedon(xx); b, bd = station(st)
     est, dr = a * b, ad * bd
-    diff, dd = smap - est, rng.choice(sdraw, NB) - dr
+    diff = smap - est; plo, phi, pb = F.pairwise_contrast(sdraw, dr)
+    if lab == "all pedons":
+        np.save(PROC / "benchmark_draws.npy", dr)
     se = np.sqrt(sdraw.var(ddof=1) + dr.var(ddof=1))
     rows.append(dict(set=lab, n_ap=int(xx.ap.sum()), n_a=int((xx.ap == 0).sum()), shared=int(shared.sum()), d_air=a, d_air_lo=np.percentile(ad, 2.5),
                      d_air_hi=np.percentile(ad, 97.5), slope=b, slope_lo=np.percentile(bd, 2.5), slope_hi=np.percentile(bd, 97.5), n_stations=len(st),
                      benchmark=np.exp(est), bench_lo=np.exp(np.percentile(dr, 2.5)), bench_hi=np.exp(np.percentile(dr, 97.5)),
-                     p_bench_ge1=float((dr >= 0).mean()), smap=np.exp(smap), log_diff=diff, ratio=np.exp(diff), ratio_lo=np.exp(np.percentile(dd, 2.5)),
-                     ratio_hi=np.exp(np.percentile(dd, 97.5)), z=diff / se, p_boot=2 * min((dd <= 0).mean(), (dd >= 0).mean())))
+                     p_bench_ge1=float((dr >= 0).mean()), smap=np.exp(smap), log_diff=diff, ratio=np.exp(diff), ratio_lo=np.exp(plo),
+                     ratio_hi=np.exp(phi), z=diff / se, p_boot=pb))
 o = pd.DataFrame(rows); o.to_csv(PROC / "benchmark_contrast.csv", index=False, float_format="%.5f"); print(o.T.to_string())

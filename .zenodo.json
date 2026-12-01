@@ -2,7 +2,7 @@
   "title": "Cropland–grassland contrasts in SMAP soil-moisture drydowns: code and results",
   "upload_type": "software",
   "description": "<p>Analysis code and author-generated results for the manuscript <em>Cropland–grassland contrasts in satellite soil-moisture drydowns vary with evaporative demand and crop type and are not a direct measure of soil structure</em> (H. Rodrigues, in preparation).</p><p>The study compares the wet-stage loss rate of soil moisture between cropland and grassland cells (12,179 cells of the 9 km SMAP enhanced product, 187 one-degree blocks, mostly in the US Great Plains) with a structural benchmark from Kellogg Soil Survey Laboratory pedons and SCAN stations, and tests how the contrast changes with vapour pressure deficit, region, shrubland, crop type and season, retrieval, brightness temperature and MODIS land surface temperature. HYDRUS-1D scenarios separate soil exposure from compaction.</p><p><strong>Contents.</strong> <code>analysis/</code>: numbered Python scripts that download the public inputs and run the full chain. <code>results/</code>: model estimates, bootstrap and permutation summaries and 6,600 HYDRUS-1D runs. <code>docs/</code>: tables, documentation and figures drawn for the repository; the figures of the article are not included. No third-party data are redistributed.</p><p><strong>Reuse.</strong> Code: MIT licence. Results and repository figures: CC BY 4.0 (see README and results/LICENSE.txt). Input data remain under their providers' terms. The README lists the script and result file behind each table and figure.</p>",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "language": "eng",
   "access_right": "open",
   "license": "mit",

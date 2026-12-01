@@ -39,6 +39,7 @@ One line per script, from its docstring; open the file for inputs, outputs and t
 | [`25_retrieval_check.py`](../analysis/25_retrieval_check.py) | Is the faster wet-stage loss over cropland an artefact of the SMAP retrieval (vegetation and roughness parameters by land cover)? Repeat the k_wet crop/grass contrast (18 design) with: sm_scah, sm_scav the single-channel H and V retrievals (different vegetation treatment than DCA) tbv, tbh the AM brightness temperatures themselves (no retrieval): wetness w = TB_dry - TB (K), TB_dry = 99th percentile of the cell's TB; drying = rising TB Same drydown rules as 05 (wetting >= 2% of the cell's dynamic range ... scaled: for TB, a wetting is a drop >= 4 K and the noise tolerance 2 K; for soil moisture 0.02 / 0.01 m3/m3), the same loss function as 09 (k = loss / w in the wet band, w_rel > 0.7; early pairs = first pair day 0-1 after the wetting). Valid days: quality flag bit 0 clear for SCA; for TB, the DCA-valid days of the main cube (temperature and freeze filters of 04). |
 | [`33_pairs_detail.py`](../analysis/33_pairs_detail.py) | Pair-level drydown table with timing, for the pre-submission sensitivities (34). |
 | [`44_sample_whole_cell.py`](../analysis/44_sample_whole_cell.py) | Land-cover shares as fractions of the whole 9 km cell, and the within-block sample that follows. |
+| [`48_cdl_valid_area.py`](../analysis/48_cdl_valid_area.py) | Share of every EASE2 9 km cell with valid CDL data, from the 240 m tile caches of 20 (2017, 2019, 2021). |
 
 ## Rain and land surface temperature
 

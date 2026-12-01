@@ -34,6 +34,7 @@ for mp in (10, 15):
     re_("", "2015–2021, cells in both", f"k wet, 2015-2021, cells with >= {mp} pairs in both periods"); re_("", "2022–2026, cells in both", f"k wet, 2022-2026, cells with >= {mp} pairs in both periods")
 for i, mp in enumerate((20, 30, 40, 60, 80)): se_("Minimum pairs per cell" if i == 0 else "", f"{mp}", f"at least {mp} wet-stage pairs per cell")
 re_("Radiometric support", "T smoothed to 33 km", "T smoothed, Gaussian 33 km FWHM (soil smoothed too)"); re_("", "T smoothed to 40 km", "T smoothed, Gaussian 40 km FWHM (soil smoothed too)")
+re_("", "33 km, zero-cover cells as missing", "T smoothed 33 km, kernel renormalised over the cells of the table only"); re_("", "40 km, zero-cover cells as missing", "T smoothed 40 km, kernel renormalised over the cells of the table only")
 re_("", "Cell T, jointly with 33 km T", "cell T, jointly with smoothed 33 km T"); re_("", "33 km T, jointly with cell T", "smoothed 33 km T, jointly with cell T")
 re_("", "Homogeneous neighbourhoods", "homogeneous neighbourhood |T - T33| < 0.25")
 for k in (18, 27, 36): re_("", f"Thinned to {k} km spacing", f"thinned sample, {k} km spacing")
@@ -67,7 +68,7 @@ for k in range(1, 7):
 (DOC / "TABLES.md").write_text("\n".join(out))
 
 GROUPS = [("SMAP cells and drydowns", ["region", "01", "02b", "04", "05", "07", "07b", "08", "09"]), ("Pedons, stations and benchmark", ["03", "06", "10", "14", "17", "46"]),
-          ("Sample, cell attributes and pairs", ["19", "19b", "20", "21", "22", "25", "33", "44"]), ("Rain and land surface temperature", ["30a", "30b", "30c"]),
+          ("Sample, cell attributes and pairs", ["19", "19b", "20", "21", "22", "25", "33", "44", "48"]), ("Rain and land surface temperature", ["30a", "30b", "30c"]),
           ("Estimates", ["fe", "29", "29b", "34", "35", "37", "45", "47", "run"]), ("In-situ and NEON", ["24", "32a", "32b"]), ("HYDRUS-1D", ["00", "31", "36", "36b"]), ("Figures", ["41", "42", "43"])]
 doc = {}
 for f in sorted((ROOT / "analysis").glob("*.py")):
