@@ -59,8 +59,8 @@ def table5() -> pd.DataFrame:
 
 
 def main() -> None:
-    f = fixed_pairs(); f.to_csv(PROC / "hydrus_rev_fixedpairs.csv", index=False, float_format="%.4f")
-    t = table5(); t.to_csv(PROC / "hydrus_rev_table5.csv", index=False, float_format="%.3f")
+    f = fixed_pairs(); f.to_csv(PROC / "hydrus_rev_fixedpairs.csv", index=False, float_format="%.6f")
+    t = table5(); t.to_csv(PROC / "hydrus_rev_table5.csv", index=False, float_format="%.6f")
     with pd.option_context("display.width", 200, "display.max_rows", 300):
         print(f.pivot_table(index=["scn", "hist", "metric"], columns="soil", values="median").round(3).to_string())
         print(t.round(2).to_string(index=False))

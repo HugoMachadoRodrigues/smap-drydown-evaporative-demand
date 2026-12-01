@@ -362,7 +362,7 @@ def part_e(d):
     for a, bb in zip(edges[:-1], edges[1:]):
         m = (dist >= a) & (dist < bb)
         rows.append({"dist_lo_km": a, "dist_hi_km": bb, "pairs": int(m.sum()), "corr": float(np.mean(rs[i[m]] * rs[j[m]]))})
-    rc = pd.DataFrame(rows); rc.to_csv(PROC / "revision_residual_correlation.csv", index=False, float_format="%.4f")
+    rc = pd.DataFrame(rows); rc.to_csv(PROC / "revision_residual_correlation.csv", index=False, float_format="%.6f")
     print(rc.round(3).to_string(index=False))
 
 
@@ -413,8 +413,8 @@ def main() -> None:
     if "e" in parts: part_e(d)
     if "f" in parts: part_f(d)
     tag = "" if len(parts) == 6 else "_" + "".join(parts)
-    pd.DataFrame(R).to_csv(PROC / f"revision_estimates{tag}.csv", index=False, float_format="%.4f")
-    pd.DataFrame(L).to_csv(PROC / f"revision_levels{tag}.csv", index=False, float_format="%.4f")
+    pd.DataFrame(R).to_csv(PROC / f"revision_estimates{tag}.csv", index=False, float_format="%.6f")
+    pd.DataFrame(L).to_csv(PROC / f"revision_levels{tag}.csv", index=False, float_format="%.6f")
 
 
 if __name__ == "__main__":

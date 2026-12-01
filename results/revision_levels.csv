@@ -1,11 +1,11 @@
 section,quantity,diff,ci_lo,ci_hi,cells,mean
-B,share of non-positive pairs,-0.0035,-0.0093,0.0030,12179,0.0934
-B,mean pair spacing dt (d),-0.0552,-0.1104,0.0057,12179,2.0512
-B,share of pairs with dt = 1 d,0.0171,-0.0078,0.0393,12179,0.2403
-B,share of pairs with dt = 2 d,0.0223,0.0064,0.0359,12179,0.4708
-B,share of pairs with dt >= 3 d,-0.0394,-0.0727,-0.0027,12179,0.2889
-C,relative wetness at the wetting observation,-0.0024,-0.0144,0.0090,12179,0.7817
-C,wetting interval t0 - t_prev (d),-0.0380,-0.1248,0.0421,12179,2.1282
-C,drydown length (d),-0.1649,-0.3653,0.0287,12179,8.4491
-C,first-pair spacing (d),-0.0768,-0.1622,0.0091,12179,2.0998
-D,rain-to-wetting-observation lag (d),0.0563,0.0229,0.0886,12165,0.8834
+B,share of non-positive pairs,-0.003465,-0.009328,0.002959,12179,0.093407
+B,mean pair spacing dt (d),-0.055183,-0.110419,0.005700,12179,2.051181
+B,share of pairs with dt = 1 d,0.017106,-0.007792,0.039323,12179,0.240296
+B,share of pairs with dt = 2 d,0.022273,0.006430,0.035883,12179,0.470814
+B,share of pairs with dt >= 3 d,-0.039379,-0.072681,-0.002671,12179,0.288890
+C,relative wetness at the wetting observation,-0.002440,-0.014437,0.008963,12179,0.781693
+C,wetting interval t0 - t_prev (d),-0.038001,-0.124783,0.042126,12179,2.128212
+C,drydown length (d),-0.164912,-0.365309,0.028661,12179,8.449093
+C,first-pair spacing (d),-0.076784,-0.162217,0.009121,12179,2.099762
+D,rain-to-wetting-observation lag (d),0.056300,0.022890,0.088588,12165,0.883382

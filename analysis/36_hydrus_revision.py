@@ -308,7 +308,7 @@ def main() -> None:
     c = contrasts(df[~df.failed])
     c.to_csv(PROC / "hydrus_rev_contrasts.csv", index=False, float_format="%.5g")
     s = summarize(c)
-    s.to_csv(PROC / "hydrus_rev_summary.csv", index=False, float_format="%.4g")
+    s.to_csv(PROC / "hydrus_rev_summary.csv", index=False, float_format="%.7g")
     with pd.option_context("display.width", 250, "display.max_rows", 500):
         print(s[s.metric.isin(["k_wet_all", "k_post", "k_post03", "k_wet", "k_wet2", "L_01", "E_3d", "RWU5_3d", "q5_3d", "rel_day0"])].round(3).to_string(index=False))
 

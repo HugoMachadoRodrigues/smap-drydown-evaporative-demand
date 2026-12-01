@@ -65,7 +65,7 @@ def main() -> None:
         recs.append({"quantity": f"{c} share of grass-type area (area-weighted over cells)",
                      "ratio": float(s[c].sum() / gt.sum())})
     res = pd.DataFrame(recs)
-    res.to_csv(PROC / "grass_subclasses.csv", index=False, float_format="%.4f")
+    res.to_csv(PROC / "grass_subclasses.csv", index=False, float_format="%.6f")
     print(res.round(3).to_string(index=False))
 
 

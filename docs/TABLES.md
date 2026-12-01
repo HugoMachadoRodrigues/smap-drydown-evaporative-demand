@@ -36,7 +36,7 @@ tilled and reconsolidated layers follow Strudley et al. (2008), Schwen et al. (2
 | Bootstrap block | 1° | 1.075 (1.030–1.121) | 12,179 |
 |  | 4° | 1.075 (1.007–1.151) | 12,179 |
 | Denominator of the shares | Conditional (classified pixels), 80% filter on them | 1.066 (1.007–1.124) | 15,119 |
-|  | Conditional shares, whole-cell sample | 1.073 (1.010–1.133) | 12,179 |
+|  | Conditional shares, whole-cell sample | 1.073 (1.010–1.132) | 12,179 |
 | Rate definition | Log rate k_log | 1.077 (1.011–1.138) | 12,179 |
 |  | Unscaled loss, same pairs | 1.073 (1.013–1.129) | 12,179 |
 |  | Non-positive pairs kept | 1.076 (1.004–1.144) | 12,179 |
@@ -51,7 +51,7 @@ tilled and reconsolidated layers follow Strudley et al. (2008), Schwen et al. (2
 |  | Confirmed wetting, no rain from ta to tb | 1.024 (0.960–1.098) | 6,028 |
 |  | Confirmed wetting, no rain from t0 to tb | 0.974 (0.887–1.099) | 1,771 |
 | Period, ≥ 10 pairs | 2015–2021 | 1.075 (1.004–1.146) | 12,049 |
-|  | 2022–2026 | 1.040 (0.991–1.093) | 10,966 |
+|  | 2022–2026 | 1.041 (0.991–1.093) | 10,966 |
 |  | 2015–2021, cells in both | 1.030 (0.985–1.075) | 10,871 |
 |  | 2022–2026, cells in both | 1.036 (0.987–1.087) | 10,871 |
 | Period, ≥ 15 pairs | 2015–2021 | 1.077 (1.006–1.147) | 11,669 |
@@ -59,19 +59,19 @@ tilled and reconsolidated layers follow Strudley et al. (2008), Schwen et al. (2
 |  | 2015–2021, cells in both | 1.020 (0.976–1.062) | 9,960 |
 |  | 2022–2026, cells in both | 1.020 (0.973–1.067) | 9,960 |
 | Minimum pairs per cell | 20 | 1.073 (1.013–1.131) | 11,901 |
-|  | 30 | 1.058 (1.004–1.113) | 11,279 |
+|  | 30 | 1.058 (1.005–1.113) | 11,279 |
 |  | 40 | 1.040 (0.997–1.086) | 10,478 |
 |  | 60 | 1.018 (0.976–1.062) | 8,373 |
 |  | 80 | 1.005 (0.967–1.050) | 5,936 |
 | Radiometric support | T smoothed to 33 km | 1.184 (1.023–1.335) | 12,179 |
-|  | T smoothed to 40 km | 1.208 (1.025–1.377) | 12,179 |
+|  | T smoothed to 40 km | 1.208 (1.025–1.378) | 12,179 |
 |  | 33 km, zero-cover cells as missing | 1.184 (1.023–1.335) | 12,179 |
 |  | 40 km, zero-cover cells as missing | 1.207 (1.024–1.378) | 12,179 |
 |  | Cell T, jointly with 33 km T | 1.009 (0.979–1.042) | 12,179 |
 |  | 33 km T, jointly with cell T | 1.152 (0.959–1.337) | 12,179 |
 |  | Homogeneous neighbourhoods | 1.119 (1.014–1.223) | 8,354 |
 |  | Thinned to 18 km spacing | 1.071 (0.995–1.145) | 3,043 |
-|  | Thinned to 27 km spacing | 1.063 (0.994–1.137) | 1,351 |
+|  | Thinned to 27 km spacing | 1.064 (0.994–1.137) | 1,351 |
 |  | Thinned to 36 km spacing | 1.073 (0.980–1.184) | 769 |
 | Comparator | Cropland vs grassland/pasture only | 1.072 (1.016–1.127) | 12,179 |
 |  | Shrubland vs grassland/pasture | 0.990 (0.909–1.081) | 12,179 |
@@ -102,7 +102,7 @@ tilled and reconsolidated layers follow Strudley et al. (2008), Schwen et al. (2
 |---|---|---|---|---|---|
 | DCA, March–November | 0.980 (0.913–1.043) | 1.003 (0.959–1.060) | 1.205 (1.082–1.281) | 1.144 (1.065–1.191) | 1.039 (0.991–1.082) |
 | DCA, April–October rules | 0.985 (0.921–1.047) | 1.015 (0.967–1.082) | 1.205 (1.102–1.267) | 1.156 (1.083–1.194) | 1.053 (1.004–1.101) |
-| SCA-H | 1.134 (1.026–1.228) | 1.037 (0.963–1.122) | 1.197 (1.106–1.287) | 1.116 (1.052–1.179) | 1.115 (1.052–1.181) |
+| SCA-H | 1.134 (1.026–1.227) | 1.037 (0.963–1.122) | 1.197 (1.106–1.287) | 1.116 (1.052–1.179) | 1.115 (1.052–1.181) |
 | SCA-V | 1.112 (1.031–1.183) | 1.034 (0.978–1.104) | 1.179 (1.106–1.246) | 1.115 (1.060–1.152) | 1.109 (1.054–1.168) |
 | Brightness temperature V | 1.081 (1.002–1.147) | 1.031 (0.977–1.093) | 1.287 (1.126–1.391) | 1.212 (1.022–1.352) | 1.100 (1.031–1.173) |
 | Brightness temperature H | 1.073 (1.003–1.137) | 1.043 (0.989–1.110) | 1.331 (1.152–1.438) | 1.274 (1.078–1.412) | 1.109 (1.042–1.184) |
@@ -111,7 +111,7 @@ tilled and reconsolidated layers follow Strudley et al. (2008), Schwen et al. (2
 | LST excess, all seasons | +0.05 (0.01–0.10) | +0.13 (0.04–0.21) | +0.33 (0.21–0.44) | +0.26 (0.15–0.39) | +0.15 (0.09–0.20) |
 | LST excess, spring | +0.29 (0.10–0.48) | +0.36 (0.08–0.61) | +0.57 (0.41–0.72) | +0.58 (0.37–0.80) | +0.42 (0.27–0.54) |
 | LST excess, summer | +0.03 (−0.04 to 0.11) | +0.11 (−0.01 to 0.20) | +0.25 (0.09–0.36) | +0.21 (−0.00 to 0.35) | +0.11 (0.04–0.18) |
-| LST excess, autumn | +0.08 (−0.01 to 0.20) | +0.18 (0.05–0.33) | +0.25 (0.16–0.33) | +0.20 (0.10–0.30) | +0.15 (0.08–0.23) |
+| LST excess, autumn | +0.08 (−0.01 to 0.20) | +0.18 (0.05–0.33) | +0.25 (0.16–0.33) | +0.19 (0.10–0.30) | +0.15 (0.08–0.23) |
 
 ## Table 4
 
@@ -119,8 +119,8 @@ tilled and reconsolidated layers follow Strudley et al. (2008), Schwen et al. (2
 
 | Crop type | All months | March–May | June–August | September–November |
 |---|---|---|---|---|
-| Winter small grains | 1.198 (1.063–1.341) | 1.077 (0.942–1.235) | 1.142 (0.990–1.313) | 1.393 (1.181–1.569) |
-| Summer row crops | 1.108 (0.992–1.213) | 1.086 (0.986–1.207) | 0.869 (0.789–0.972) | 1.058 (0.962–1.166) |
+| Winter small grains | 1.198 (1.064–1.341) | 1.077 (0.942–1.235) | 1.142 (0.990–1.313) | 1.393 (1.181–1.569) |
+| Summer row crops | 1.108 (0.991–1.213) | 1.086 (0.986–1.207) | 0.869 (0.789–0.972) | 1.058 (0.962–1.166) |
 | Spring small grains | 1.055 (0.904–1.211) | 1.025 (0.853–1.202) | 1.131 (0.998–1.252) | 1.029 (0.891–1.212) |
 | Fallow and idle | 0.842 (0.710–1.009) | 0.845 (0.681–1.052) | 1.077 (0.846–1.423) | 0.666 (0.564–0.841) |
 | Alfalfa | 0.557 (0.409–0.793) | 0.541 (0.378–0.827) | 0.626 (0.474–0.977) | 0.566 (0.416–0.788) |
@@ -148,11 +148,11 @@ the soils are also given.
 | Scenario (spring unless stated) | Post-change k, controlled | 5th–95th pct | Post-change k, realistic | Season-long k, realistic | Day 0–1 loss, controlled / realistic |
 |---|---|---|---|---|---|
 | Compacted Ap under grass | 0.96–0.98 | 0.54–1.02 | same | 0.98–0.99 | 0.92–1.00 |
-| Loosened Ap under grass | 0.99–1.06 | 0.67–1.25 | same | 0.98–1.00 | 1.01–1.04 |
+| Loosened Ap under grass | 0.99–1.06 | 0.67–1.25 | same | 0.98–1.01 | 1.01–1.04 |
 | Strictly bare | 1.35–1.44 | 1.06–1.69 | 1.13–1.60 | 1.56–1.63 | 1.28–1.33 / 1.07–1.21 |
-| Compacted Ap, bare | 1.27–1.34 | 0.79–1.60 | 1.09–1.12 | 1.19–1.49 | 1.21–1.33 / 0.93–0.96 |
+| Compacted Ap, bare | 1.28–1.34 | 0.79–1.60 | 1.09–1.12 | 1.19–1.49 | 1.21–1.33 / 0.93–0.96 |
 | Tilled Ap, bare | 1.34–1.57 | 0.78–2.00 | 1.22–1.99 | 1.58–1.74 | 1.35–1.38 / 1.16–1.29 |
-| No-till with residue | 1.02–1.04 | 0.77–1.33 | 0.86–1.17 | 1.09–1.16 | 1.03–1.09 / 0.86–1.02 |
+| No-till with residue | 1.02–1.05 | 0.77–1.33 | 0.86–1.17 | 1.09–1.16 | 1.03–1.09 / 0.86–1.02 |
 | Autumn stubble after harvest | 1.04–1.16 | 0.71–1.42 | 0.84–1.26 | 1.21–1.24 | 1.04–1.08 / 0.83–0.96 |
 | Autumn stubble, tilled | 1.34–1.50 | 0.25–2.00 | 1.20–1.92 | 1.46–1.67 | 1.33–1.34 / 1.08–1.29 |
-| Summer row crop, closed canopy | — | — | 1.09–1.11 | 1.08–1.12 | — / 1.02–1.08 |
+| Summer row crop, closed canopy | — | — | 1.09–1.11 | 1.08–1.12 | — / 1.02–1.07 |

@@ -206,7 +206,7 @@ def main():
         recs = {"A": part_a, "B": part_b, "B2": part_b2, "D": part_d}[p](d)
         sec = {"A": "retrieval", "B": "lst", "B2": "lst_common", "D": "variants"}[p]
         old = pd.concat([old[old.section != sec], pd.DataFrame(recs)])
-        old.to_csv(f, index=False, float_format="%.4f")
+        old.to_csv(f, index=False, float_format="%.6f")
         print(pd.DataFrame(recs).round(3).to_string(index=False))
 
 

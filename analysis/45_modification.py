@@ -135,4 +135,4 @@ for g in ("all", "VPD low", "VPD mid", "VPD high", "outside box"):
     k = G[g]; r = F.estimate(d[k], y[k], [T[k]], return_draws=True); sd_ = 2 * r["draws"][:, 0]; dif = 2 * r["est"][0] - lb
     lo, hi, pb = F.pairwise_contrast(sd_, bd); z_ = dif / np.sqrt(sd_.var(ddof=1) + bd.var(ddof=1))
     R.append({"section": "B", "quantity": f"SMAP / benchmark, {g}", "kind": "ratio", "est": np.exp(dif), "ci_lo": np.exp(lo), "ci_hi": np.exp(hi), "cells": int(k.sum()), "note": f"bootstrap p {pb:.5f}; z {z_:.2f}"}); print(R[-1], flush=True)
-pd.DataFrame(R).to_csv(PROC / "modification.csv", index=False, float_format="%.5f")
+pd.DataFrame(R).to_csv(PROC / "modification.csv", index=False, float_format="%.6f")

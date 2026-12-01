@@ -1,10 +1,10 @@
 quantity,ratio,ci_lo,ci_hi,cells,fe_blocks,boot_blocks
-cropland vs grassland/pasture only,1.0716,1.0163,1.1272,12179.0000,187.0000,75.0000
-other hay vs grassland/pasture only,0.8128,0.6420,1.0782,12179.0000,187.0000,75.0000
-shrubland vs grassland/pasture only,0.9902,0.9092,1.0806,12179.0000,187.0000,75.0000
-all other classes vs grassland/pasture only,1.1788,0.8923,1.4857,12179.0000,187.0000,75.0000
-"main contrast, cells with hay + shrubland < 5% of the cell",1.0314,0.9858,1.0876,6684.0000,159.0000,61.0000
-"main contrast, cells with hay + shrubland < 20% of grass-type area",1.0306,0.9864,1.0827,7846.0000,155.0000,60.0000
-p_grasspast share of grass-type area (area-weighted over cells),0.6806,,,,,
-p_hay share of grass-type area (area-weighted over cells),0.0177,,,,,
-p_shrub share of grass-type area (area-weighted over cells),0.3017,,,,,
+cropland vs grassland/pasture only,1.071607,1.016337,1.127231,12179.000000,187.000000,75.000000
+other hay vs grassland/pasture only,0.812802,0.641971,1.078228,12179.000000,187.000000,75.000000
+shrubland vs grassland/pasture only,0.990207,0.909243,1.080592,12179.000000,187.000000,75.000000
+all other classes vs grassland/pasture only,1.178815,0.892299,1.485732,12179.000000,187.000000,75.000000
+"main contrast, cells with hay + shrubland < 5% of the cell",1.031410,0.985811,1.087619,6684.000000,159.000000,61.000000
+"main contrast, cells with hay + shrubland < 20% of grass-type area",1.030583,0.986395,1.082750,7846.000000,155.000000,60.000000
+p_grasspast share of grass-type area (area-weighted over cells),0.680612,,,,,
+p_hay share of grass-type area (area-weighted over cells),0.017659,,,,,
+p_shrub share of grass-type area (area-weighted over cells),0.301729,,,,,
