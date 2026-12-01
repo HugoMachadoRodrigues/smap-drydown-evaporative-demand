@@ -4,7 +4,7 @@
 
 **What can the speed at which the soil surface dries, seen from space, tell about soil structure?**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24701643.svg)](https://doi.org/10.5281/zenodo.24701643)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24721905.svg)](https://doi.org/10.5281/zenodo.24721905)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-1f7fa8)](LICENSE)
 [![Results: CC BY 4.0](https://img.shields.io/badge/results-CC%20BY%204.0-c8601e)](results/LICENSE.txt)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-55544f)](requirements.txt)
@@ -129,7 +129,7 @@ Model: `ln k = b·T + covariates + 1° block effect`, with `T = f_crop − f_gra
 
 ## How to cite
 
-> Rodrigues, H., 2026. *Cropland–grassland contrasts in SMAP soil-moisture drydowns: code and results*, version 1.0.3 [Software]. Zenodo. https://doi.org/10.5281/zenodo.24701643
+> Rodrigues, H., 2026. *Cropland–grassland contrasts in SMAP soil-moisture drydowns: code and results*, version 1.0.3 [Software]. Zenodo. https://doi.org/10.5281/zenodo.24721905
 
 GitHub's *Cite this repository* button uses [`CITATION.cff`](CITATION.cff).
 
