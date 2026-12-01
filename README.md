@@ -25,7 +25,7 @@ Code and author-generated results for:
 
 ## The question in one minute
 
-Satellites see how fast the top few centimetres of soil dry after rain, and that speed is increasingly read as a sign of soil structure and health. Cultivation, however, changes two things at once: the **structure** of the surface horizon (compaction should slow drying) and the **cover** over it (bare soil dries faster). This repository measures both sides:
+Satellites see how fast the top few centimetres of soil dry after rain, and that speed could be read as a sign of soil structure and health. Cultivation, however, changes two things at once: the **structure** of the surface horizon (compaction should slow drying) and the **cover** over it (bare soil dries faster). This repository measures both sides:
 
 1. **What structure alone should do.** Pedons from the Kellogg Soil Survey Laboratory and SCAN stations give a benchmark: cropland about 5% *slower*.
 2. **What SMAP sees.** 12,179 cropland and grassland cells (9 km) compared inside 187 one-degree blocks, mostly in the US Great Plains.
