@@ -101,7 +101,7 @@ true ratio 1.080; estimated 1.069 (95% interval 1.031-1.107); 3,600 cells, 60 on
 
 ```bash
 cp results/* data/processed/
-python analysis/43_figures_revision.py
+python analysis/50_figures.py 2 3 4 5 6 7
 ```
 
 ## How it works
@@ -119,7 +119,7 @@ Model: `ln k = b·T + covariates + 1° block effect`, with `T = f_crop − f_gra
 |---|---|
 | [`analysis/`](analysis) | Numbered scripts, one line each in [docs/SCRIPTS.md](docs/SCRIPTS.md) |
 | [`results/`](results) | Author-generated estimates and HYDRUS-1D output, described in [docs/DATA_DICTIONARY.md](docs/DATA_DICTIONARY.md) |
-| [`figures/`](figures) | Empty; scripts `42` and `43` write the figures of the article here |
+| [`figures/`](figures) | Empty; script `50` writes the figures of the article here |
 | [`docs/`](docs) | [Gallery](docs/FIGURES.md), [tables](docs/TABLES.md), [scripts](docs/SCRIPTS.md), [data sources](docs/DATA_SOURCES.md), [dictionary](docs/DATA_DICTIONARY.md), [how to reproduce](docs/REPRODUCE.md) |
 | [`examples/`](examples) | Short runnable examples |
 | [`tools/`](tools) | Rebuilds the documentation (`python tools/make_docs.py`) |

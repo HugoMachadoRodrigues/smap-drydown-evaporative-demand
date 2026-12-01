@@ -85,5 +85,6 @@ One line per script, from its docstring; open the file for inputs, outputs and t
 | Script | What it does |
 |---|---|
 | [`41_figure_data.py`](../analysis/41_figure_data.py) | Data behind the explanatory figures (trajectories instead of single numbers). |
-| [`42_figures.py`](../analysis/42_figures.py) | Explanatory figures for the manuscript (replaces 40_figures.py). |
-| [`43_figures_revision.py`](../analysis/43_figures_revision.py) | Figures 2-7 of the manuscript (pre-submission review), from the canonical estimates only. |
+| [`50_figures.py`](../analysis/50_figures.py) | Figures 1-7 of the manuscript, drawn from the canonical estimates only (no estimate is computed here, except the percentiles of the HYDRUS ensemble and the k of the example drydown in Fig. 1c). |
+| [`42_figures.py`](../analysis/42_figures.py) | Earlier figures of the manuscript, replaced by 50_figures.py, which still uses the Fig. 1 helpers of this script. |
+| [`43_figures_revision.py`](../analysis/43_figures_revision.py) | Earlier Figures 2-7 of the manuscript, from the canonical estimates only (replaced by 50_figures.py). |

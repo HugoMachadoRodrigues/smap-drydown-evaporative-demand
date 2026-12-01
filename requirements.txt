@@ -18,3 +18,4 @@ lightgbm==4.7.0
 econml==0.17.0
 phydrus==0.2.0
 matplotlib==3.11.2
+cmcrameri==1.10

@@ -1,4 +1,4 @@
-"""Figures 2-7 of the manuscript (pre-submission review), from the canonical estimates only.
+"""Earlier Figures 2-7 of the manuscript, from the canonical estimates only (replaced by 50_figures.py).
 
 Fig 1 is unchanged (42_figures.py fig1). Styling, colours and helpers come from 42_figures.py.
 

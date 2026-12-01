@@ -69,7 +69,7 @@ for k in range(1, 7):
 
 GROUPS = [("SMAP cells and drydowns", ["region", "01", "02b", "04", "05", "07", "07b", "08", "09"]), ("Pedons, stations and benchmark", ["03", "06", "10", "14", "17", "46"]),
           ("Sample, cell attributes and pairs", ["19", "19b", "20", "21", "22", "25", "33", "44", "48"]), ("Rain and land surface temperature", ["30a", "30b", "30c"]),
-          ("Estimates", ["fe", "29", "29b", "34", "35", "37", "45", "47", "run"]), ("In-situ and NEON", ["24", "32a", "32b"]), ("HYDRUS-1D", ["00", "31", "36", "36b"]), ("Figures", ["41", "42", "43"])]
+          ("Estimates", ["fe", "29", "29b", "34", "35", "37", "45", "47", "run"]), ("In-situ and NEON", ["24", "32a", "32b"]), ("HYDRUS-1D", ["00", "31", "36", "36b"]), ("Figures", ["41", "50", "42", "43"])]
 doc = {}
 for f in sorted((ROOT / "analysis").glob("*.py")):
     d = (ast.get_docstring(ast.parse(f.read_text())) or "").split("\n\n")[0]

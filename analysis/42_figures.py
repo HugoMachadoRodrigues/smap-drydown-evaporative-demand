@@ -1,4 +1,4 @@
-"""Explanatory figures for the manuscript (replaces 40_figures.py).
+"""Earlier figures of the manuscript, replaced by 50_figures.py, which still uses the Fig. 1 helpers of this script.
 
 Each figure carries one message, stated in its panels with arrows and text boxes so that it reads without the
 caption. Data: processed outputs of 18-32 and 41 (trajectories), SMAP cube for the method example.

@@ -12,13 +12,13 @@ python examples/01_read_results.py
 
 ## 2. Redraw Figs. 2–7 and the HYDRUS-1D table from the published results
 
-This needs no downloads. It takes a few minutes. Fig. 1 is not redrawn here because it needs the processed cell data.
+This needs no downloads. It takes a few minutes. Fig. 1 is not redrawn here because it needs the processed cell data, and Fig. 2c is drawn without the number of cells per bin for the same reason.
 
 ```bash
 pip install -r requirements.txt
 cp results/* data/processed/
 python analysis/36b_hydrus_postchange.py      # rebuilds hydrus_rev_table5.csv and hydrus_rev_fixedpairs.csv
-python analysis/43_figures_revision.py        # redraws figures/fig2_…fig7_*.png|pdf
+python analysis/50_figures.py 2 3 4 5 6 7     # redraws figures/fig2_…fig7_*.png|pdf
 ```
 
 
@@ -80,8 +80,7 @@ scripts use the Great Plains window that the station analyses need.
    - `36b_hydrus_postchange.py`
 8. **Figures:**
    - `41_figure_data.py B` (permutation draws, if not run in step 5)
-   - `42_figures.py 1`
-   - `43_figures_revision.py`
+   - `50_figures.py`
 
 Scripts 08 and 09 come from an earlier matched design that the paper does not report. They are kept because 09
 writes the per-cell loss rates (`cell_loss_function_conus.csv`) that every later step uses, and 10 reuses functions
@@ -105,13 +104,13 @@ from them.
 | NEON eddy-covariance and sensor pairs | `32a_neon_download.py`, `32b_neon_pairs.py` | `neon_pairs.csv` |
 | Table 6 (HYDRUS-1D post-change k, day 0–1 loss) | `36_hydrus_revision.py`, `36b_hydrus_postchange.py` | `hydrus_rev_table5.csv` (file name of an earlier table number), `hydrus_rev_fixedpairs.csv`, `hydrus_rev_summary.csv` |
 | HYDRUS-1D runs (6,600) and daily 0–5 cm θ at 06:00 | `36_hydrus_revision.py` | `hydrus_rev_runs.csv`, `hydrus_rev_contrasts.csv`, `hydrus_rev_daily_theta05.npz` |
-| Fig. 1 (study design) | `42_figures.py 1` | needs the processed cell data (rebuilt by the pipeline) |
-| Fig. 2 (sample-wide contrast, permutation, dose–response) | `43_figures_revision.py 2`; permutations from `41_figure_data.py B` | `revision_estimates.csv`, `fig_placebo_draws.csv` |
-| Fig. 3 (checks) | `43_figures_revision.py 3` | `revision_estimates.csv`, `grass_subclasses.csv`, `revision_secondary.csv` |
-| Fig. 4 (crop calendar, climate) | `43_figures_revision.py 4` | `revision_estimates.csv`, `revision_secondary.csv` |
-| Fig. 5 (evaporative demand) | `43_figures_revision.py 5` | `modification.csv`, `revision_estimates.csv`, `revision_secondary.csv` |
-| Fig. 6 (MODIS LST trajectories) | `43_figures_revision.py 6` | `fig_lst_trajectory_balanced.csv`, `revision_secondary.csv` |
-| Fig. 7 (HYDRUS-1D) | `43_figures_revision.py 7` | `hydrus_rev_runs.csv`, `hydrus_rev_contrasts.csv` |
+| Fig. 1 (study design) | `50_figures.py 1` | needs the processed cell data and the downloads (rebuilt by the pipeline) |
+| Fig. 2 (sample-wide contrast, permutation, dose–response) | `50_figures.py 2`; permutations from `41_figure_data.py B` | `revision_estimates.csv`, `fig_placebo_draws.csv` |
+| Fig. 3 (checks) | `50_figures.py 3` | `revision_estimates.csv`, `grass_subclasses.csv`, `revision_secondary.csv` |
+| Fig. 4 (crop calendar, climate) | `50_figures.py 4` | `revision_estimates.csv`, `revision_secondary.csv` |
+| Fig. 5 (evaporative demand) | `50_figures.py 5` | `modification.csv`, `revision_estimates.csv`, `revision_secondary.csv` |
+| Fig. 6 (MODIS LST trajectories) | `50_figures.py 6` | `fig_lst_trajectory_balanced.csv`, `revision_secondary.csv` |
+| Fig. 7 (HYDRUS-1D) | `50_figures.py 7` | `hydrus_rev_runs.csv`, `hydrus_rev_contrasts.csv` |
 
 
 The shared estimator for all SMAP contrasts is `analysis/fe_common.py`. It regresses ln k on T = f_crop − f_grass
