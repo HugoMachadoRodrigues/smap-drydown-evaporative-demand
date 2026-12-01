@@ -72,7 +72,7 @@ def part_b(d, p):
             if len(m) < 5:
                 print("too few blocks", g, lag, len(m), x.kind.value_counts().to_dict()); continue
             for j, kd in enumerate(("crop", "grass")):
-                rows.append(dict(tercile=g, lag=lag, kind=kd, w=m[kd].mean(), lo=lo[j], hi=hi[j], blocks=len(m), cells=int((x.kind == kd).sum())))
+                rows.append(dict(tercile=g, lag=lag, kind=kd, w=m[kd].mean(), lo=lo[j], hi=hi[j], blocks=len(m), cells=int(((x.kind == kd) & x.fe.isin(m.index)).sum())))
             if lag:
                 r = F.estimate(d[k], W.loc[k, lag].to_numpy(), [d["T"][k].to_numpy()])
                 con.append(dict(tercile=g, lag=lag, diff=2 * r["est"][0], lo=2 * r["lo"][0], hi=2 * r["hi"][0], cells=r["cells"], fe_blocks=r["fe_blocks"]))
