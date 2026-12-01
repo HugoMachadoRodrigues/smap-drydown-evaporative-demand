@@ -136,6 +136,5 @@ The DOI [10.5281/zenodo.24701643](https://doi.org/10.5281/zenodo.24701643) alway
 ## Licence and contact
 
 Code: [MIT](LICENSE). Results and figures: [CC BY 4.0](results/LICENSE.txt). Input data remain under their providers' terms.
-Generative AI (Claude, Anthropic) assisted with writing, debugging and auditing the code and with the figures; the author is responsible for the content.
 
 Hugo Rodrigues, University of Florida, IFAS Range Cattle Research and Education Center · [ORCID](https://orcid.org/0000-0002-8070-8126) · questions: [open an issue](https://github.com/HugoMachadoRodrigues/smap-drydown-evaporative-demand/issues)
