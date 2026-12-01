@@ -129,7 +129,7 @@ Model: `ln k = b·T + covariates + 1° block effect`, with `T = f_crop − f_gra
 
 ## How to cite
 
-> Rodrigues, H., 2026. *Cropland–grassland contrasts in SMAP soil-moisture drydowns: code and results*, version 1.0.1 [Software]. Zenodo. https://doi.org/10.5281/zenodo.24701643
+> Rodrigues, H., 2026. *Cropland–grassland contrasts in SMAP soil-moisture drydowns: code and results*, version 1.0.1 [Software]. Zenodo. https://doi.org/10.5281/zenodo.24704437
 
 The DOI [10.5281/zenodo.24701643](https://doi.org/10.5281/zenodo.24701643) always points to the latest version. GitHub's *Cite this repository* button uses [`CITATION.cff`](CITATION.cff).
 
