@@ -21,7 +21,7 @@
 
 Code and author-generated results for:
 
-> Rodrigues, H. *Satellite-observed differences in post-rain soil drying between croplands and grasslands are largest in regions with high vapour pressure deficit.* Manuscript in preparation.
+> Rodrigues, H. *Do satellite soil moisture drydowns reflect soil structure?* Manuscript in preparation.
 
 ## The question in one minute
 
