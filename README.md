@@ -21,7 +21,7 @@
 
 Code and author-generated results for:
 
-> Rodrigues, H. *Do satellite soil moisture drydowns reflect soil structure? A cropland–grassland comparison across the US Great Plains.* Manuscript in preparation.
+> Rodrigues, H. *Soil moisture drydowns in croplands and grasslands of the US Great Plains from SMAP observations.* Manuscript in preparation.
 
 ## The question in one minute
 
