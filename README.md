@@ -97,11 +97,11 @@ $ python examples/03_within_block_estimator.py
 true ratio 1.080; estimated 1.069 (95% interval 1.031-1.107); 3,600 cells, 60 one-degree blocks, 15 bootstrap blocks
 ```
 
-**4. Redraw the figures of the article (all but the maps of Figs. 2, 3 and 9) from the published results** (a few minutes, no downloads; needs `pip install -r requirements.txt`)
+**4. Redraw the figures of the article (all but the maps of Figs. 3, 4, 9 and 11) from the published results** (a few minutes, no downloads; needs `pip install -r requirements.txt`)
 
 ```bash
 cp results/* data/processed/
-python analysis/52_figures.py 0 1 4 5 6 7 8 10 11 12 13
+python analysis/54_figures.py 1 2 5 6 7 8 10 12 13 14 15 16 17
 ```
 
 ## How it works

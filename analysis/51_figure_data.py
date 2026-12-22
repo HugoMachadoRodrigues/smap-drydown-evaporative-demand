@@ -1,4 +1,4 @@
-"""Data behind Figs. 3, 4, 8, 9 and 13 of the article (descriptive summaries and influence; run after 44-47).
+"""Data behind Figs. 4, 5, 10, 11 and 16 of the article (descriptive summaries and influence; run after 44-47).
 
   A  setting of each cell: T, maximum VPD, k_wet, number of wet-stage pairs, shrubland share of the grass-type area
   B  composite drydowns: storage above the dry floor relative to its value at the wetting observation,
